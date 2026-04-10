@@ -1,0 +1,1467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prepared Citizen | Gear. Mindset. Readiness.</title>
+<meta name="description" content="Essential survival gear, EDC, and preparedness equipment for modern civilians.">
+<!-- Google Analytics — replace G-XXXXXXXXXX with your Measurement ID from analytics.google.com/analytics/web -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-XXXXXXXXXX');
+</script>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Barlow:wght@300;400;600&family=Barlow+Condensed:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+:root{
+  --black:#080808;--dark:#111;--card:#171717;--card2:#1e1e1e;
+  --border:#252525;--border2:#2e2e2e;--green:#4a6741;--green2:#5c8254;
+  --accent:#6fa866;--gold:#c8963c;--text:#e4e0d8;--muted:#8a8680;--faint:#3a3835;
+  --display:'Bebas Neue',sans-serif;--cond:'Barlow Condensed',sans-serif;--body:'Barlow',sans-serif;
+}
+body{background:var(--black);color:var(--text);font-family:var(--body);font-size:15px;line-height:1.6;overflow-x:hidden}
+nav{position:fixed;top:0;left:0;right:0;z-index:999;height:60px;background:rgba(8,8,8,.96);backdrop-filter:blur(10px);border-bottom:1px solid var(--border);display:flex;align-items:center}
+.nav-wrap{max-width:1200px;margin:0 auto;width:100%;padding:0 24px;display:flex;align-items:center;justify-content:space-between}
+.logo{cursor:pointer;display:flex;align-items:center;gap:10px}
+.logo-mark{width:28px;height:28px;background:var(--green);clip-path:polygon(50% 0%,100% 25%,100% 75%,50% 100%,0% 75%,0% 25%);flex-shrink:0}
+.logo-text{font-family:var(--display);font-size:20px;letter-spacing:2px;color:var(--text)}
+.logo-text span{color:var(--accent)}
+.nav-links{display:flex;align-items:center;gap:28px;list-style:none}
+.nav-links a{font-family:var(--cond);font-size:13px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);text-decoration:none;cursor:pointer;transition:color .2s}
+.nav-links a:hover,.nav-links a.active{color:var(--accent)}
+.nav-cta{background:var(--green)!important;color:var(--text)!important;padding:7px 18px!important}
+.nav-cta:hover{background:var(--green2)!important}
+.ham{display:none;flex-direction:column;gap:5px;cursor:pointer;padding:4px}
+.ham span{display:block;width:22px;height:2px;background:var(--text)}
+.mob-menu{display:none;position:fixed;top:60px;left:0;right:0;bottom:0;background:var(--black);z-index:998;padding:32px 24px;flex-direction:column;gap:4px}
+.mob-menu.open{display:flex}
+.mob-menu a{font-family:var(--cond);font-size:22px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--text);text-decoration:none;padding:14px 0;border-bottom:1px solid var(--border);cursor:pointer}
+.page{display:none;padding-top:60px}
+.page.active{display:block}
+.hero{min-height:calc(100vh - 60px);display:flex;align-items:center;position:relative;overflow:hidden}
+.hero-grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.018) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.018) 1px,transparent 1px);background-size:56px 56px}
+.hero-glow{position:absolute;top:-100px;left:-100px;width:600px;height:600px;background:radial-gradient(circle,rgba(74,103,65,.1) 0%,transparent 70%)}
+.hero-inner{position:relative;z-index:2;max-width:1200px;margin:0 auto;padding:80px 24px}
+.hero-tag{display:inline-flex;align-items:center;gap:10px;font-family:var(--cond);font-size:12px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--accent);margin-bottom:20px}
+.hero-tag::before{content:'';width:20px;height:1px;background:var(--accent)}
+.hero-h1{font-family:var(--display);font-size:clamp(64px,10vw,110px);line-height:.9;letter-spacing:2px;margin-bottom:24px}
+.hero-h1 em{font-style:normal;color:var(--accent);display:block}
+.hero-sub{font-size:17px;font-weight:300;color:var(--muted);max-width:460px;line-height:1.7;margin-bottom:36px}
+.btn-row{display:flex;gap:14px;flex-wrap:wrap}
+.btn-primary{display:inline-flex;align-items:center;background:var(--green);color:white;padding:13px 30px;font-family:var(--cond);font-size:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;border:none;cursor:pointer;transition:background .2s}
+.btn-primary:hover{background:var(--green2)}
+.btn-outline{display:inline-flex;align-items:center;background:transparent;color:var(--text);padding:12px 30px;font-family:var(--cond);font-size:14px;font-weight:700;letter-spacing:2px;text-transform:uppercase;border:1px solid var(--border2);cursor:pointer;transition:border-color .2s,color .2s}
+.btn-outline:hover{border-color:var(--accent);color:var(--accent)}
+.hero-stats{display:flex;gap:40px;margin-top:48px;padding-top:48px;border-top:1px solid var(--border)}
+.stat-num{font-family:var(--display);font-size:42px;color:var(--text);line-height:1}
+.stat-label{font-family:var(--cond);font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--faint);margin-top:4px}
+.trust{background:var(--dark);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:24px 0}
+.trust-inner{max-width:1200px;margin:0 auto;padding:0 24px;display:flex;justify-content:center;flex-wrap:wrap}
+.trust-item{display:flex;align-items:center;gap:10px;padding:8px 32px;border-right:1px solid var(--border)}
+.trust-item:last-child{border-right:none}
+.trust-icon{font-size:18px}
+.trust-label{font-family:var(--cond);font-size:12px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted)}
+section{padding:72px 0}
+.container{max-width:1200px;margin:0 auto;padding:0 24px}
+.sec-label{display:flex;align-items:center;gap:10px;font-family:var(--cond);font-size:11px;font-weight:600;letter-spacing:3px;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.sec-label::after{content:'';display:block;width:32px;height:1px;background:var(--accent)}
+.sec-title{font-family:var(--display);font-size:clamp(36px,5vw,54px);letter-spacing:2px;line-height:.95;margin-bottom:12px}
+.sec-desc{font-size:15px;color:var(--muted);font-weight:300;max-width:480px}
+.sec-head{display:flex;align-items:flex-end;justify-content:space-between;margin-bottom:44px;gap:20px;flex-wrap:wrap}
+.cat-grid{display:grid;grid-template-columns:repeat(6,1fr)}
+.cat-card{padding:28px 20px;border-right:1px solid var(--border);cursor:pointer;transition:background .2s;position:relative;background:var(--dark)}
+.cat-card:last-child{border-right:none}
+.cat-card::after{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:var(--accent);transform:scaleX(0);transition:transform .3s;transform-origin:left}
+.cat-card:hover{background:var(--card2)}
+.cat-card:hover::after{transform:scaleX(1)}
+.cat-icon{font-size:24px;margin-bottom:12px;display:block}
+.cat-name{font-family:var(--cond);font-size:14px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--text);margin-bottom:4px}
+.cat-count{font-size:12px;color:var(--muted)}
+.cat-section{margin-bottom:56px}
+.cat-section:last-child{margin-bottom:0}
+.cat-sec-head{display:flex;align-items:center;gap:16px;margin-bottom:24px;padding-bottom:16px;border-bottom:1px solid var(--border)}
+.cat-sec-bar{width:3px;height:26px;background:var(--green);flex-shrink:0}
+.cat-sec-title{font-family:var(--display);font-size:28px;letter-spacing:2px;flex:1}
+.cat-sec-count{font-family:var(--cond);font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
+.prod-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1px;background:var(--border)}
+.prod-card{background:var(--card);display:flex;flex-direction:column;transition:background .2s}
+.prod-card:hover{background:var(--card2)}
+.prod-body{padding:22px;flex:1;display:flex;flex-direction:column}
+.prod-cat{font-family:var(--cond);font-size:10px;font-weight:600;letter-spacing:2.5px;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.prod-badge{display:inline-block;background:var(--green);font-family:var(--cond);font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:white;padding:2px 9px;margin-bottom:8px}
+.prod-badge.gold{background:var(--gold);color:#080808}
+.prod-name{font-family:var(--cond);font-size:17px;font-weight:700;color:var(--text);line-height:1.2;margin-bottom:10px}
+.prod-desc{font-size:13px;color:var(--muted);font-weight:300;line-height:1.6;flex:1;margin-bottom:18px}
+.prod-foot{display:flex;align-items:center;justify-content:space-between;padding-top:14px;border-top:1px solid var(--border);margin-top:auto}
+.prod-price{font-family:var(--cond);font-size:20px;font-weight:700;color:var(--gold)}
+.prod-btn{background:var(--green);color:white;border:none;padding:9px 16px;font-family:var(--cond);font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;cursor:pointer;transition:background .2s}
+.prod-btn:hover{background:var(--green2)}
+.aff-note{font-size:11px;color:var(--faint);padding:10px 22px;border-top:1px solid var(--border);font-style:italic}
+.blog-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:1px;background:var(--border)}
+.blog-card{background:var(--card);cursor:pointer;transition:background .2s;display:flex;flex-direction:column}
+.blog-card:hover{background:var(--card2)}
+.blog-thumb{aspect-ratio:16/9;background:var(--card2);display:flex;align-items:center;justify-content:center;font-size:40px;position:relative}
+.blog-overlay{position:absolute;inset:0;background:linear-gradient(to bottom,transparent 40%,rgba(8,8,8,.6))}
+.blog-body{padding:22px;flex:1;display:flex;flex-direction:column}
+.blog-meta{display:flex;align-items:center;gap:12px;margin-bottom:10px}
+.blog-tag{font-family:var(--cond);font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--accent);background:rgba(74,103,65,.15);padding:3px 9px}
+.blog-date{font-size:11px;color:var(--muted)}
+.blog-title{font-family:var(--cond);font-size:18px;font-weight:700;color:var(--text);line-height:1.25;margin-bottom:10px}
+.blog-excerpt{font-size:13px;color:var(--muted);font-weight:300;line-height:1.6;flex:1}
+.blog-arrow{font-family:var(--cond);font-size:12px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent);margin-top:16px}
+.email-sec{background:var(--dark);border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:72px 0;text-align:center}
+.email-inner{max-width:560px;margin:0 auto;padding:0 24px}
+.email-form{display:flex;margin-top:28px}
+.email-input{flex:1;background:var(--card2);border:1px solid var(--border2);border-right:none;padding:13px 18px;font-family:var(--body);font-size:14px;color:var(--text);outline:none}
+.email-input:focus{border-color:var(--green)}
+.email-input::placeholder{color:var(--muted)}
+.email-submit{background:var(--green);color:white;border:none;padding:13px 24px;font-family:var(--cond);font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;cursor:pointer;transition:background .2s;white-space:nowrap}
+.email-submit:hover{background:var(--green2)}
+.email-fine{font-size:12px;color:var(--muted);margin-top:12px}
+.email-ok{display:none;margin-top:14px;background:rgba(74,103,65,.2);border:1px solid var(--green);padding:12px;font-family:var(--cond);font-size:13px;font-weight:600;letter-spacing:1px;color:var(--accent)}
+.yt-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:1px;background:var(--border)}
+.yt-card{background:var(--card);transition:background .2s}
+.yt-card:hover{background:var(--card2)}
+.yt-thumb{aspect-ratio:16/9;background:var(--card2);display:flex;align-items:center;justify-content:center;position:relative;font-size:40px}
+.yt-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:rgba(8,8,8,.4)}
+.yt-btn{width:50px;height:50px;background:rgba(255,255,255,.9);border-radius:50%;display:flex;align-items:center;justify-content:center}
+.yt-btn::after{content:'';border-left:18px solid #080808;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+.yt-body{padding:18px}
+.yt-title{font-family:var(--cond);font-size:16px;font-weight:700;color:var(--text);margin-bottom:6px;line-height:1.2}
+.yt-meta{font-size:12px;color:var(--muted)}
+.page-hero{background:var(--dark);border-bottom:1px solid var(--border);padding:64px 0 48px}
+.breadcrumb{font-family:var(--cond);font-size:11px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--muted);margin-bottom:20px}
+.breadcrumb span{color:var(--accent)}
+.filter-bar{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:36px}
+.filter-btn{background:transparent;color:var(--muted);border:1px solid var(--border);padding:7px 16px;font-family:var(--cond);font-size:12px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;cursor:pointer;transition:all .2s}
+.filter-btn:hover,.filter-btn.active{background:var(--green);color:white;border-color:var(--green)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:start}
+.about-text h3{font-family:var(--cond);font-size:17px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--text);margin:28px 0 12px;padding-bottom:10px;border-bottom:1px solid var(--border)}
+.about-text h3:first-child{margin-top:0}
+.about-text p{font-size:14px;color:var(--muted);font-weight:300;line-height:1.8;margin-bottom:14px}
+.values{display:flex;flex-direction:column}
+.value{padding:20px;border:1px solid var(--border);border-bottom:none;position:relative}
+.value:last-child{border-bottom:1px solid var(--border)}
+.value::before{content:'';position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--green)}
+.value-title{font-family:var(--cond);font-size:14px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--text);margin-bottom:6px}
+.value-desc{font-size:13px;color:var(--muted);font-weight:300;line-height:1.6}
+.article-wrap{max-width:720px;margin:0 auto;padding:56px 24px}
+.article-wrap h2{font-family:var(--cond);font-size:22px;font-weight:700;letter-spacing:1px;text-transform:uppercase;color:var(--text);margin:40px 0 14px;padding-bottom:10px;border-bottom:1px solid var(--border)}
+.article-wrap p{font-size:15px;color:var(--muted);font-weight:300;line-height:1.8;margin-bottom:18px}
+.intro-box{font-size:16px;color:var(--text);font-weight:400;padding:20px 24px;border-left:3px solid var(--green);background:var(--card);margin-bottom:32px;line-height:1.7}
+.art-prod{background:var(--card);border:1px solid var(--border);padding:22px;margin:24px 0;display:flex;gap:18px;align-items:flex-start}
+.art-num{font-family:var(--display);font-size:48px;color:var(--border2);line-height:1;flex-shrink:0;width:52px}
+.art-prod-name{font-family:var(--cond);font-size:18px;font-weight:700;color:var(--text);margin-bottom:8px}
+.art-prod-desc{font-size:13px;color:var(--muted);font-weight:300;line-height:1.6;margin-bottom:14px}
+footer{background:var(--dark);border-top:1px solid var(--border);padding:56px 0 28px}
+.footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:40px;margin-bottom:40px}
+.footer-brand p{font-size:13px;color:var(--muted);font-weight:300;line-height:1.7;margin-top:14px;max-width:260px}
+.footer-col h4{font-family:var(--cond);font-size:11px;font-weight:700;letter-spacing:2.5px;text-transform:uppercase;color:var(--muted);margin-bottom:16px}
+.footer-col ul{list-style:none}
+.footer-col li{margin-bottom:10px}
+.footer-col a{font-size:13px;color:var(--muted);text-decoration:none;cursor:pointer;transition:color .2s}
+.footer-col a:hover{color:var(--accent)}
+.footer-bottom{border-top:1px solid var(--border);padding-top:20px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px}
+.footer-disc{font-size:11px;color:var(--faint);font-style:italic;max-width:580px;line-height:1.6}
+.footer-copy{font-family:var(--cond);font-size:11px;letter-spacing:1px;text-transform:uppercase;color:var(--faint)}
+@media(max-width:1024px){.cat-grid{grid-template-columns:repeat(3,1fr)}.footer-grid{grid-template-columns:1fr 1fr}.about-grid{grid-template-columns:1fr}}
+@media(max-width:768px){.nav-links{display:none}.ham{display:flex}.cat-grid{grid-template-columns:1fr 1fr}.sec-head{flex-direction:column;align-items:flex-start}.hero-stats{flex-wrap:wrap;gap:24px}.trust-item{padding:8px 16px}.email-form{flex-direction:column}.email-input{border-right:1px solid var(--border2)}.footer-grid{grid-template-columns:1fr}.about-grid{grid-template-columns:1fr}}
+@media(max-width:480px){.cat-grid{grid-template-columns:1fr}.btn-row{flex-direction:column}}
+
+.prod-stars{display:flex;align-items:center;gap:6px;margin-bottom:8px}
+.stars{color:#c8963c;font-size:13px;letter-spacing:1px}
+.star-count{font-size:11px;color:var(--muted);font-family:var(--cond);letter-spacing:0.5px}
+.ebook-bar{background:linear-gradient(135deg,#1a2a1a 0%,#0e1a0e 100%);border-top:2px solid var(--green);border-bottom:1px solid var(--border);padding:20px 0}
+.ebook-inner{max-width:1200px;margin:0 auto;padding:0 24px;display:flex;align-items:center;justify-content:space-between;gap:20px;flex-wrap:wrap}
+.ebook-left{display:flex;align-items:center;gap:16px}
+.ebook-icon{font-size:32px;flex-shrink:0}
+.ebook-label{font-family:var(--cond);font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:4px}
+.ebook-title{font-family:var(--display);font-size:22px;letter-spacing:1px;color:var(--text)}
+.ebook-desc{font-size:13px;color:var(--muted);font-weight:300;margin-top:2px}
+.ebook-btn{background:var(--gold);color:var(--black);border:none;padding:12px 28px;font-family:var(--cond);font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;cursor:pointer;transition:opacity .2s;white-space:nowrap;text-decoration:none;display:inline-block}
+.ebook-btn:hover{opacity:.85}
+.kit-page{padding:72px 0}
+.kit-hero{background:linear-gradient(135deg,#0e1a0e 0%,var(--dark) 100%);border-bottom:1px solid var(--border);padding:64px 0 48px}
+.kit-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-bottom:48px}
+.kit-card{background:var(--card);border:1px solid var(--border);padding:28px;display:flex;flex-direction:column;position:relative;transition:border-color .2s,transform .2s;cursor:pointer}
+.kit-card:hover{border-color:var(--green);transform:translateY(-2px)}
+.kit-card.selected{border-color:var(--green);border-width:2px}
+.kit-card.selected::before{content:'SELECTED';position:absolute;top:-1px;right:16px;background:var(--green);color:white;font-family:var(--cond);font-size:10px;font-weight:700;letter-spacing:2px;padding:3px 10px}
+.kit-badge{font-family:var(--cond);font-size:11px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.kit-name{font-family:var(--display);font-size:28px;letter-spacing:1px;margin-bottom:6px}
+.kit-range{font-family:var(--cond);font-size:22px;font-weight:700;color:var(--gold);margin-bottom:16px}
+.kit-items{list-style:none;margin-bottom:20px;flex:1}
+.kit-items li{font-size:13px;color:var(--muted);padding:5px 0;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:8px;font-weight:300}
+.kit-items li::before{content:'';width:5px;height:5px;background:var(--green);border-radius:50%;flex-shrink:0}
+.kit-total{font-family:var(--cond);font-size:14px;font-weight:700;color:var(--text);margin-bottom:16px;padding-top:12px;border-top:1px solid var(--border2)}
+.kit-links{display:flex;flex-direction:column;gap:8px}
+.kit-link{display:block;background:var(--green);color:white;text-align:center;padding:9px 16px;font-family:var(--cond);font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;text-decoration:none;transition:background .2s}
+.kit-link:hover{background:var(--green2)}
+.kit-note{font-size:12px;color:var(--muted);font-style:italic;text-align:center;margin-top:32px}
+@media(max-width:900px){.kit-grid{grid-template-columns:1fr}}
+
+.yt-section{background:var(--dark);border-top:1px solid var(--border);padding:72px 0}
+.yt-featured{display:grid;grid-template-columns:1fr 340px;gap:32px;align-items:start;margin-bottom:48px}
+.yt-main-embed{position:relative;padding-bottom:56.25%;height:0;overflow:hidden;background:var(--card);border:1px solid var(--border)}
+.yt-main-embed iframe{position:absolute;top:0;left:0;width:100%;height:100%;border:none}
+.yt-channel-panel{display:flex;flex-direction:column;gap:16px}
+.yt-channel-card{background:var(--card);border:1px solid var(--border);padding:24px;position:relative}
+.yt-channel-card::before{content:'';position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--green),transparent)}
+.yt-channel-name{font-family:var(--display);font-size:28px;letter-spacing:2px;margin-bottom:6px}
+.yt-channel-sub{font-family:var(--cond);font-size:12px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:16px}
+.yt-channel-desc{font-size:13px;color:var(--muted);font-weight:300;line-height:1.7;margin-bottom:20px}
+.yt-subscribe-btn{display:flex;align-items:center;justify-content:center;gap:8px;background:#ff0000;color:white;border:none;padding:12px 20px;font-family:var(--cond);font-size:13px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;cursor:pointer;text-decoration:none;transition:opacity .2s;width:100%}
+.yt-subscribe-btn:hover{opacity:.85}
+.yt-subscribe-btn::before{content:'▶';font-size:11px}
+.yt-recent-label{font-family:var(--cond);font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;color:var(--muted);margin-bottom:16px;display:flex;align-items:center;gap:10px}
+.yt-recent-label::after{content:'';flex:1;height:1px;background:var(--border)}
+.yt-playlist{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--border)}
+.yt-card2{background:var(--card);transition:background .2s}
+.yt-card2:hover{background:var(--card2)}
+.yt-card2 iframe{width:100%;aspect-ratio:16/9;border:none;display:block}
+.yt-card2-body{padding:14px}
+.yt-card2-title{font-family:var(--cond);font-size:14px;font-weight:700;color:var(--text);line-height:1.3;margin-bottom:6px}
+.yt-card2-meta{font-size:11px;color:var(--muted)}
+.yt-cta-row{display:flex;justify-content:center;margin-top:32px}
+@media(max-width:900px){.yt-featured{grid-template-columns:1fr}.yt-playlist{grid-template-columns:1fr 1fr}}
+@media(max-width:600px){.yt-playlist{grid-template-columns:1fr}}
+
+.search-wrap{background:var(--dark);border-bottom:1px solid var(--border);padding:20px 0}
+.search-inner{max-width:1200px;margin:0 auto;padding:0 24px;display:flex;gap:12px;align-items:center}
+.search-box{flex:1;display:flex;align-items:center;background:var(--card2);border:1px solid var(--border2);overflow:hidden;transition:border-color .2s}
+.search-box:focus-within{border-color:var(--green)}
+.search-icon{padding:0 14px;color:var(--muted);font-size:16px;flex-shrink:0}
+.search-input{flex:1;background:transparent;border:none;outline:none;padding:12px 0;font-family:var(--body);font-size:14px;color:var(--text)}
+.search-input::placeholder{color:var(--muted)}
+.search-clear{padding:0 14px;color:var(--muted);cursor:pointer;font-size:18px;display:none;background:none;border:none;line-height:1;transition:color .2s}
+.search-clear:hover{color:var(--text)}
+.search-filter{display:flex;gap:6px;flex-wrap:wrap}
+.search-results-count{font-family:var(--cond);font-size:12px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--muted);padding:0 24px;margin-bottom:-12px}
+.no-results{text-align:center;padding:60px 24px;color:var(--muted)}
+.no-results-title{font-family:var(--display);font-size:32px;letter-spacing:2px;margin-bottom:8px;color:var(--text)}
+.no-results-sub{font-size:14px;font-weight:300}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-wrap">
+    <div class="logo" id="nav-logo">
+      <div class="logo-mark"></div>
+      <div class="logo-text">PREPARED<span>CITIZEN</span></div>
+    </div>
+    <ul class="nav-links">
+      <li><a id="nl-home" class="active">Home</a></li>
+      <li><a id="nl-gear">Gear</a></li>
+      <li><a id="nl-guides">Guides</a></li>
+      <li><a id="nl-about">About</a></li>
+      <li><a id="nl-kit">Build Your Kit</a></li>
+      <li><a id="nl-shop" class="nav-cta">Shop Now</a></li>
+    </ul>
+    <div class="ham" id="ham-btn"><span></span><span></span><span></span></div>
+  </div>
+</nav>
+
+
+<div class="ebook-bar" style="margin-top:60px">
+  <div class="ebook-inner">
+    <div class="ebook-left">
+      <div class="ebook-icon">📖</div>
+      <div>
+        <div class="ebook-label">New Release</div>
+        <div class="ebook-title">Prepared Civilian — The Ebook</div>
+        <div class="ebook-desc">The complete guide to civilian preparedness, mindset, and gear selection.</div>
+      </div>
+    </div>
+    <a class="ebook-btn" href="https://lurkzfirearm.gumroad.com/l/miagx?_gl=1*8kjp8t*_ga*MTUwNDMzNTY2NS4xNzc1MTQ3MzIw*_ga_6LJN6D94N6*czE3NzU3NTgwMDQkbzUkZzEkdDE3NzU3NTgwMDQkajYwJGwwJGgw" target="_blank" rel="noopener">Get the Ebook &rarr;</a>
+  </div>
+</div>
+<div style="background:var(--black);border-bottom:1px solid var(--border);padding:8px 0">
+  <div style="max-width:1200px;margin:0 auto;padding:0 24px;display:flex;align-items:center;gap:16px;justify-content:flex-end">
+    <span style="font-family:var(--cond);font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--muted)">Follow Us:</span>
+    <a href="https://www.youtube.com/@preparedcitizenz" target="_blank" rel="noopener" style="font-family:var(--cond);font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--muted);text-decoration:none">&#9654; YouTube</a>
+    <a href="https://www.tiktok.com/@preparedcitizens" target="_blank" rel="noopener" style="font-family:var(--cond);font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--accent);text-decoration:none">&#9670; TikTok</a>
+  </div>
+</div>
+<div class="mob-menu" id="mobMenu">
+  <a id="mob-home">Home</a>
+  <a id="mob-gear">Shop Gear</a>
+  <a id="mob-guides">Guides</a>
+  <a id="mob-about">About</a>
+  <a id="mob-tiktok">TikTok</a>
+  <a id="mob-kit">Build Your Kit</a>
+</div>
+
+<!-- HOME -->
+<div id="pg-home" class="page active">
+  <div class="hero">
+    <div class="hero-grid"></div>
+    <div class="hero-glow"></div>
+    <div class="hero-inner">
+      <div class="hero-tag">Prepare. Adapt. Survive.</div>
+      <h1 class="hero-h1">Be Ready<em>When Others</em>Aren't.</h1>
+      <p class="hero-sub">Essential gear, mindset, and preparation for modern civilians. No fluff. No gimmicks. Just what works.</p>
+      <div class="btn-row">
+        <button class="btn-primary" id="hero-shop">Shop Gear</button>
+        <button class="btn-outline" id="hero-guides">View Guides</button>
+        <button class="btn-outline" id="hero-kit">Build Your Kit</button>
+      </div>
+      <div class="hero-stats">
+        <div><div class="stat-num">56</div><div class="stat-label">Curated Items</div></div>
+        <div><div class="stat-num">6</div><div class="stat-label">Categories</div></div>
+        <div><div class="stat-num">100%</div><div class="stat-label">Field Tested</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="trust">
+    <div class="trust-inner">
+      <div class="trust-item"><span class="trust-icon">🎯</span><span class="trust-label">Practical Picks</span></div>
+      <div class="trust-item"><span class="trust-icon">🔒</span><span class="trust-label">No Paid Placements</span></div>
+      <div class="trust-item"><span class="trust-icon">💡</span><span class="trust-label">Real-World Tested</span></div>
+      <div class="trust-item"><span class="trust-icon">📦</span><span class="trust-label">Ships via Amazon</span></div>
+    </div>
+  </div>
+  <section style="padding:0;background:var(--dark);border-bottom:1px solid var(--border)">
+    <div class="cat-grid">
+      <div class="cat-card" data-cat="edc"><span class="cat-icon">🔦</span><div class="cat-name">Everyday Carry</div><div class="cat-count">10 items</div></div>
+      <div class="cat-card" data-cat="survival"><span class="cat-icon">🏕</span><div class="cat-name">Survival Gear</div><div class="cat-count">20 items</div></div>
+      <div class="cat-card" data-cat="medical"><span class="cat-icon">🩺</span><div class="cat-name">Medical</div><div class="cat-count">8 items</div></div>
+      <div class="cat-card" data-cat="home"><span class="cat-icon">🏠</span><div class="cat-name">Home Prep</div><div class="cat-count">6 items</div></div>
+      <div class="cat-card" data-cat="tactical"><span class="cat-icon">🎯</span><div class="cat-name">Tactical</div><div class="cat-count">7 items</div></div>
+    </div>
+  </section>
+  <section>
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-label">Top Picks</div>
+          <h2 class="sec-title">Recommended Gear</h2>
+          <p class="sec-desc">Handpicked for reliability, value, and real-world performance.</p>
+        </div>
+        <button class="btn-outline" id="home-view-all">View All Gear &rarr;</button>
+      </div>
+      <div class="prod-grid" id="home-gear"></div>
+    </div>
+  </section>
+  <section style="background:var(--dark);border-top:1px solid var(--border)">
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-label">From The Channel</div>
+          <h2 class="sec-title">Latest Videos</h2>
+        </div>
+        <button class="btn-outline" id="yt-btn">YouTube &rarr;</button>
+      </div>
+      <div class="yt-playlist" style="background:var(--border)">
+        <div class="yt-card2">
+          <iframe src="https://www.youtube.com/embed/IK6Euj-At-M?rel=0&modestbranding=1" title="Prepared Citizen Video 1" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+          <div class="yt-card2-body"><div class="yt-card2-title">Latest Upload</div><div class="yt-card2-meta">Prepared Citizen</div></div>
+        </div>
+        <div class="yt-card2">
+          <iframe src="https://www.youtube.com/embed/yhmK69lEuz4?rel=0&modestbranding=1" title="Prepared Citizen Video 2" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+          <div class="yt-card2-body"><div class="yt-card2-title">Recent Upload</div><div class="yt-card2-meta">Prepared Citizen</div></div>
+        </div>
+        <div class="yt-card2">
+          <iframe src="https://www.youtube.com/embed/PRiERNw2ECE?rel=0&modestbranding=1" title="Prepared Citizen Video 3" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
+          <div class="yt-card2-body"><div class="yt-card2-title">Recent Upload</div><div class="yt-card2-meta">Prepared Citizen</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="email-sec">
+    <div class="email-inner">
+      <div class="sec-label" style="justify-content:center">Free Resource</div>
+      <h2 class="sec-title">Get My Essential Gear List</h2>
+      <p class="sec-desc" style="margin:0 auto">The exact loadout I recommend for every prepared civilian.</p>
+      <div class="email-form">
+        <input type="email" class="email-input" id="em1" placeholder="Enter your email address">
+        <button class="email-submit" id="em1-btn">Get List</button>
+      </div>
+      <div class="email-ok" id="es1">&#10003; Confirmed. Check your inbox.</div>
+      <p class="email-fine">No spam. Unsubscribe anytime.</p>
+    </div>
+  </div>
+  <section style="background:var(--dark);border-top:1px solid var(--border)">
+    <div class="container">
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center">
+        <div>
+          <div class="sec-label">Prepared Civilian Ebook</div>
+          <h2 class="sec-title">The Complete<br>Preparedness Playbook</h2>
+          <p style="font-size:15px;color:var(--muted);font-weight:300;line-height:1.7;margin:16px 0 28px">Gear is only part of the equation. The Prepared Civilian ebook covers threat assessment, home defense, mindset, and the frameworks that separate truly prepared citizens from everyone else.</p>
+          <a class="ebook-btn" href="https://lurkzfirearm.gumroad.com/l/miagx?_gl=1*8kjp8t*_ga*MTUwNDMzNTY2NS4xNzc1MTQ3MzIw*_ga_6LJN6D94N6*czE3NzU3NTgwMDQkbzUkZzEkdDE3NzU3NTgwMDQkajYwJGwwJGgw" target="_blank" rel="noopener">Get the Ebook &rarr;</a>
+        </div>
+        <div style="background:var(--card);border:1px solid var(--border);padding:32px;position:relative">
+          <div style="position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--green),transparent)"></div>
+          <div style="font-size:48px;margin-bottom:16px">📖</div>
+          <div style="font-family:var(--display);font-size:32px;letter-spacing:2px;margin-bottom:8px">PREPARED<br>CIVILIAN</div>
+          <div style="font-family:var(--cond);font-size:13px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:20px">The Ebook</div>
+          <ul style="list-style:none;display:flex;flex-direction:column;gap:10px">
+            <li style="font-size:13px;color:var(--muted);display:flex;align-items:center;gap:10px"><span style="color:var(--green);font-weight:700">&#10003;</span> Threat Assessment Frameworks</li>
+            <li style="font-size:13px;color:var(--muted);display:flex;align-items:center;gap:10px"><span style="color:var(--green);font-weight:700">&#10003;</span> Home Defense Strategy</li>
+            <li style="font-size:13px;color:var(--muted);display:flex;align-items:center;gap:10px"><span style="color:var(--green);font-weight:700">&#10003;</span> Gear Selection System</li>
+            <li style="font-size:13px;color:var(--muted);display:flex;align-items:center;gap:10px"><span style="color:var(--green);font-weight:700">&#10003;</span> Preparedness Mindset</li>
+            <li style="font-size:13px;color:var(--muted);display:flex;align-items:center;gap:10px"><span style="color:var(--green);font-weight:700">&#10003;</span> Complete Kit Checklists</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="sec-head">
+        <div>
+          <div class="sec-label">Guides &amp; Articles</div>
+          <h2 class="sec-title">From The Field</h2>
+        </div>
+        <button class="btn-outline" id="home-all-guides">All Articles &rarr;</button>
+      </div>
+      <div class="blog-grid" id="home-blog"></div>
+    </div>
+  </section>
+</div>
+
+<!-- GEAR -->
+<div id="pg-gear" class="page">
+  <div class="page-hero">
+    <div class="container">
+      <div class="breadcrumb">Home / <span id="gear-crumb">All Gear</span></div>
+      <div class="sec-label">Curated Selection</div>
+      <h1 class="sec-title" id="gear-title">All Gear</h1>
+      <p class="sec-desc" id="gear-desc">Handpicked gear for prepared civilians. All links go directly to Amazon.</p>
+    </div>
+  </div>
+  <div class="search-wrap" id="search-wrap">
+    <div class="search-inner">
+      <div class="search-box">
+        <span class="search-icon">&#128269;</span>
+        <input type="text" class="search-input" id="search-input" placeholder="Search all 53 products..." autocomplete="off">
+        <button class="search-clear" id="search-clear">&#215;</button>
+      </div>
+    </div>
+  </div>
+  <div class="search-results-count" id="results-count" style="display:none"></div>
+  <section>
+    <div class="container">
+      <div class="filter-bar">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="edc">EDC</button>
+        <button class="filter-btn" data-filter="survival">Survival</button>
+        <button class="filter-btn" data-filter="medical">Medical</button>
+        <button class="filter-btn" data-filter="home">Home Prep</button>
+        <button class="filter-btn" data-filter="tactical">Tactical</button>
+        <button class="filter-btn" data-filter="budget">Budget</button>
+        <button class="filter-btn" data-filter="maintenance">Gun Maintenance</button>
+      </div>
+      <div id="gear-list"></div>
+      <p style="font-size:11px;color:var(--faint);font-style:italic;margin-top:28px">*As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.</p>
+    </div>
+  </section>
+</div>
+
+<!-- GUIDES -->
+<div id="pg-guides" class="page">
+  <div class="page-hero">
+    <div class="container">
+      <div class="breadcrumb">Home / <span>Guides</span></div>
+      <div class="sec-label">Preparedness Knowledge</div>
+      <h1 class="sec-title">Guides &amp; Articles</h1>
+      <p class="sec-desc">Actionable, no-fluff guides for building your preparedness foundation.</p>
+    </div>
+  </div>
+
+  <!-- YOUTUBE SECTION -->
+  <div class="yt-section" id="yt-section">
+    <div class="container">
+      <div class="sec-label">Prepared Citizen Channel</div>
+      <h2 class="sec-title" style="margin-bottom:8px">Watch &amp; Learn</h2>
+      <p class="sec-desc" style="margin-bottom:40px">Gear breakdowns, kit builds, and field tests. New videos posted regularly.</p>
+
+      <!-- Featured video — most recent -->
+      <div style="position:relative;padding-bottom:56.25%;height:0;overflow:hidden;background:var(--card);border:1px solid var(--border);margin-bottom:32px">
+        <iframe
+          src="https://www.youtube.com/embed/IK6Euj-At-M?rel=0&modestbranding=1"
+          title="Prepared Citizen — Latest Video"
+          style="position:absolute;top:0;left:0;width:100%;height:100%;border:none"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+      </div>
+
+      <!-- 3-video grid -->
+      <div class="yt-recent-label">All Recent Videos</div>
+      <div class="yt-playlist" style="background:var(--border);margin-bottom:32px">
+        <div class="yt-card2">
+          <iframe
+            src="https://www.youtube.com/embed/IK6Euj-At-M?rel=0&modestbranding=1"
+            title="Video 1"
+            style="width:100%;aspect-ratio:16/9;border:none;display:block"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen loading="lazy">
+          </iframe>
+          <div class="yt-card2-body">
+            <div class="yt-card2-title">Latest Upload</div>
+            <div class="yt-card2-meta">Prepared Citizen</div>
+          </div>
+        </div>
+        <div class="yt-card2">
+          <iframe
+            src="https://www.youtube.com/embed/yhmK69lEuz4?rel=0&modestbranding=1"
+            title="Video 2"
+            style="width:100%;aspect-ratio:16/9;border:none;display:block"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen loading="lazy">
+          </iframe>
+          <div class="yt-card2-body">
+            <div class="yt-card2-title">Recent Upload</div>
+            <div class="yt-card2-meta">Prepared Citizen</div>
+          </div>
+        </div>
+        <div class="yt-card2">
+          <iframe
+            src="https://www.youtube.com/embed/PRiERNw2ECE?rel=0&modestbranding=1"
+            title="Video 3"
+            style="width:100%;aspect-ratio:16/9;border:none;display:block"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen loading="lazy">
+          </iframe>
+          <div class="yt-card2-body">
+            <div class="yt-card2-title">Recent Upload</div>
+            <div class="yt-card2-meta">Prepared Citizen</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Channel links -->
+      <div style="display:flex;gap:16px;justify-content:center;flex-wrap:wrap">
+        <a class="yt-subscribe-btn" style="display:inline-flex;width:auto;padding:14px 40px" href="https://www.youtube.com/@preparedcitizenz?sub_confirmation=1" target="_blank" rel="noopener">&#9654; Subscribe on YouTube</a>
+        <a class="btn-outline" style="display:inline-flex;padding:14px 32px" href="https://www.youtube.com/@preparedcitizenz/videos" target="_blank" rel="noopener">View All Videos &rarr;</a>
+      </div>
+
+    </div>
+  </div>
+
+  <section>
+    <div class="container">
+      <div class="sec-label" style="margin-top:8px">Articles &amp; Guides</div>
+      <div class="blog-grid" id="guides-list"></div>
+    </div>
+  </section>
+</div>
+
+<!-- ARTICLE -->
+<div id="pg-article" class="page">
+  <div class="page-hero">
+    <div class="container">
+      <div class="breadcrumb">Home / <span id="bc-guides" style="cursor:pointer">Guides</span> / <span id="art-crumb">Article</span></div>
+      <div id="art-meta" style="display:flex;gap:12px;align-items:center;margin-top:20px;margin-bottom:16px"></div>
+      <h1 class="sec-title" id="art-title" style="font-size:clamp(30px,5vw,58px)"></h1>
+    </div>
+  </div>
+  <div class="article-wrap" id="art-body"></div>
+</div>
+
+<!-- ABOUT -->
+<div id="pg-about" class="page">
+  <div class="page-hero">
+    <div class="container">
+      <div class="breadcrumb">Home / <span>About</span></div>
+      <div class="sec-label" style="margin-top:20px">Our Mission</div>
+      <h1 class="sec-title">Built on Discipline.<br>Driven by Readiness.</h1>
+      <p class="sec-desc" style="margin-top:16px">The responsibility to protect yourself and your family belongs to you.</p>
+    </div>
+  </div>
+  <section>
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <h3>The Story</h3>
+          <p>Prepared Citizen started out of frustration. Too many sites were either fear-mongering or selling overpriced junk with zero real-world testing. We built something different.</p>
+          <p>We're not a store. We don't manufacture anything. We're a trusted curator — a fellow civilian who has spent years narrowing down what actually performs when it counts.</p>
+          <p>Every recommendation on this site is something we'd personally carry. If it's here, it earned its place.</p>
+          <h3>What We Are Not</h3>
+          <p>We are not doomsday preppers. We are not political. We are not selling fear. We are ordinary citizens who believe in self-reliance, discipline, and having the right tools on hand before you need them.</p>
+        </div>
+        <div class="values">
+          <div class="value"><div class="value-title">Practicality First</div><div class="value-desc">Every item earns its place through real-world utility. No gimmicks, no tactical theater.</div></div>
+          <div class="value"><div class="value-title">Honest Recommendations</div><div class="value-desc">We do not accept payment for placement. If we recommend it, we'd actually use it.</div></div>
+          <div class="value"><div class="value-title">Budget Awareness</div><div class="value-desc">Preparedness shouldn't cost a fortune. We always include budget-conscious options.</div></div>
+          <div class="value"><div class="value-title">Continuous Learning</div><div class="value-desc">Gear evolves. Our recommendations are updated regularly as better options emerge.</div></div>
+          <div class="value"><div class="value-title">Community</div><div class="value-desc">Prepared communities are stronger communities. Share the knowledge.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <div class="email-sec">
+    <div class="email-inner">
+      <div class="sec-label" style="justify-content:center">Stay Connected</div>
+      <h2 class="sec-title">Join The List</h2>
+      <p class="sec-desc" style="margin:0 auto">Weekly preparedness briefings and exclusive gear picks.</p>
+      <div class="email-form">
+        <input type="email" class="email-input" id="em2" placeholder="Your email address">
+        <button class="email-submit" id="em2-btn">Subscribe</button>
+      </div>
+      <div class="email-ok" id="es2">&#10003; Welcome aboard. Check your inbox.</div>
+    </div>
+  </div>
+</div>
+
+<!-- BUILD YOUR KIT -->
+<div id="pg-kit" class="page">
+  <div class="kit-hero">
+    <div class="container">
+      <div class="breadcrumb">Home / <span>Build Your Kit</span></div>
+      <div class="sec-label" style="margin-top:20px">Gear Bundles</div>
+      <h1 class="sec-title">Build Your Survival Kit</h1>
+      <p class="sec-desc">Choose a budget range. Every item links directly to Amazon. Build smart, build ready.</p>
+    </div>
+  </div>
+  <div class="kit-page">
+    <div class="container">
+      <div class="kit-grid">
+
+        <!-- STARTER KIT -->
+        <div class="kit-card">
+          <div class="kit-badge">Starter Kit</div>
+          <div class="kit-name">Starter Kit</div>
+          <div class="kit-range">$100–$200 Budget</div>
+          <ul class="kit-items">
+            <li>Gerber Gear Multi-Tool</li>
+            <li>Headlamp</li>
+            <li>Anker Battery Bank</li>
+            <li>Tactical Gloves</li>
+            <li>Balaclava Face Mask</li>
+            <li>LifeStraw Water Filter</li>
+            <li>BIC Lighters</li>
+            <li>Emergency Sleeping Bags</li>
+            <li>Emergency Thermal Blankets</li>
+            <li>Survival Food</li>
+            <li>SurviveX First Aid Kit</li>
+            <li>Gerber Ultimate Survival Knife</li>
+          </ul>
+          <div class="kit-total">Est. Total: ~$150–$200</div>
+          <div class="kit-links">
+            <a class="kit-link" href="https://amzn.to/4dBOOWW" target="_blank" rel="noopener">Gerber Multi-Tool &rarr;</a>
+            <a class="kit-link" href="https://amzn.to/3Qtl4lh" target="_blank" rel="noopener">Headlamp &rarr;</a>
+            <a class="kit-link" href="https://amzn.to/4edzPm4" target="_blank" rel="noopener">Anker Battery Bank &rarr;</a>
+            <a class="kit-link" href="https://amzn.to/4mkGflF" target="_blank" rel="noopener">Tactical Gloves &rarr;</a>
+            <a class="kit-link" href="https://amzn.to/4vrwoyG" target="_blank" rel="noopener">Balaclava &rarr;</a>
+            <a class="kit-link" href="https://amzn.to/4vjBn4f" target="_blank" rel="noopener">LifeStraw &rarr;</a>
+            <a class="kit-link" href="https://amzn.to/3PWADSs" target="_blank" rel="noopener">BIC Lighters &rarr;</a>
+            <a class="kit-link" href="https://amzn.to/4cfvCf8" target="_blank" rel="noopener">Emergency Sleeping Bags &rarr;</a>
+            <a class="kit-link" href="https://amzn.to/3O7sryg" target="_blank" rel="noopener">Thermal Blankets &rarr;</a>
+            <a class="kit-link" href="https://amzn.to/47O362V" target="_blank" rel="noopener">Survival Food &rarr;</a>
+            <a class="kit-link" href="https://amzn.to/4ebLd1T" target="_blank" rel="noopener">SurviveX First Aid Kit &rarr;</a>
+            <a class="kit-link" href="https://amzn.to/3OjYCdE" target="_blank" rel="noopener">Gerber Survival Knife &rarr;</a>
+          </div>
+        </div>
+
+        <!-- ADVANCED KIT -->
+        <div class="kit-card">
+          <div class="kit-badge">Most Popular</div>
+          <div class="kit-name">Advanced Kit</div>
+          <div class="kit-range">$300–$450 Budget</div>
+          <ul class="kit-items">
+            <li>Everything in Starter Kit</li>
+            <li>Spyderco Tenacious Folding Knife</li>
+            <li>Olight Arkfeld Pro Ultra</li>
+            <li>DudeWipes On-The-Go</li>
+            <li>Heavy Duty Survival Tarp</li>
+            <li>Ferro Rod Fire Starter</li>
+            <li>CRKT Woods Chogan Axe</li>
+            <li>Mossy Oak Folding Saw</li>
+            <li>CAT Tourniquet</li>
+            <li>Chest Seal</li>
+            <li>Raynic Emergency Radio &amp; Charger</li>
+          </ul>
+          <div class="kit-total">Est. Total: ~$300–$450</div>
+          <div class="kit-links">
+            <a class="kit-link" href="https://amzn.to/4vlYxaa" target="_blank" rel="noopener">Spyderco Tenacious Knife &rarr;</a>
+            <a class="kit-link" href="https://amzn.to/4chQJO4" target="_blank" rel="noopener">Olight Arkfeld Pro Ultra &rarr;</a>
+            <a class="kit-link" href="https://amzn.to/4mlspPN" target="_blank" rel="noopener">DudeWipes &rarr;</a>
+            <a class="kit-link" href="https://amzn.to/4dw7bwl" target="_blank" rel="noopener">Survival Tarp &rarr;</a>
+            <a class="kit-link" href="https://amzn.to/4dx8cUX" target="_blank" rel="noopener">Ferro Rod &rarr;</a>
+            <a class="kit-link" href="https://amzn.to/4mgKRsO" target="_blank" rel="noopener">CRKT Axe &rarr;</a>
+            <a class="kit-link" href="https://amzn.to/4vjTc3b" target="_blank" rel="noopener">Mossy Oak Folding Saw &rarr;</a>
+            <a class="kit-link" href="https://amzn.to/4sWso7p" target="_blank" rel="noopener">CAT Tourniquet &rarr;</a>
+            <a class="kit-link" href="https://amzn.to/4dwg4Ge" target="_blank" rel="noopener">Chest Seal &rarr;</a>
+            <a class="kit-link" href="https://amzn.to/41XAyR4" target="_blank" rel="noopener">Raynic Emergency Radio &rarr;</a>
+          </div>
+        </div>
+
+        <!-- EXPERT KIT -->
+        <div class="kit-card">
+          <div class="kit-badge">Full Setup</div>
+          <div class="kit-name">Expert Kit</div>
+          <div class="kit-range">$500+ Budget</div>
+          <ul class="kit-items">
+            <li>Everything in Starter &amp; Advanced Kit</li>
+            <li>Mountain House Freeze Dried Food</li>
+            <li>5 Gallon Water Jugs</li>
+            <li>Potassium Iodide Tablets</li>
+            <li>Medical Shears</li>
+            <li>QuickClot Stop Bleed Gauze</li>
+            <li>Jackery Portable Power Station</li>
+            <li>Faraday Bags EMP Protection</li>
+          </ul>
+          <div class="kit-total">Est. Total: ~$500–$700</div>
+          <div class="kit-links">
+            <a class="kit-link" href="https://amzn.to/41VFPIT" target="_blank" rel="noopener">Mountain House Freeze Dried Food &rarr;</a>
+            <a class="kit-link" href="https://amzn.to/4cBmYc8" target="_blank" rel="noopener">5 Gallon Water Jugs &rarr;</a>
+            <a class="kit-link" href="https://amzn.to/4sJcqgh" target="_blank" rel="noopener">Potassium Iodide Tablets &rarr;</a>
+            <a class="kit-link" href="https://amzn.to/48lDtGS" target="_blank" rel="noopener">Medical Shears &rarr;</a>
+            <a class="kit-link" href="https://amzn.to/4srfCwO" target="_blank" rel="noopener">QuickClot Stop Bleed Gauze &rarr;</a>
+            <a class="kit-link" href="https://amzn.to/47RNBXT" target="_blank" rel="noopener">Jackery Power Station &rarr;</a>
+            <a class="kit-link" href="https://amzn.to/3NTI1NV" target="_blank" rel="noopener">Faraday Bags EMP Protection &rarr;</a>
+          </div>
+        </div>
+
+      </div>
+      <!-- MEDICAL BUNDLE -->
+      <div style="background:var(--card);border:1px solid var(--border);padding:32px;margin-top:48px">
+        <div style="display:flex;align-items:center;gap:16px;margin-bottom:24px;padding-bottom:20px;border-bottom:1px solid var(--border);flex-wrap:wrap">
+          <div style="width:3px;height:32px;background:var(--green);flex-shrink:0"></div>
+          <div>
+            <div class="kit-badge" style="margin-bottom:6px">Specialty Bundle</div>
+            <div style="font-family:var(--display);font-size:28px;letter-spacing:2px">Trauma Medical Bundle</div>
+          </div>
+          <div style="margin-left:auto;font-family:var(--cond);font-size:20px;font-weight:700;color:var(--gold)">Est. ~$80&ndash;$120</div>
+        </div>
+        <p style="font-size:14px;color:var(--muted);font-weight:300;line-height:1.7;margin-bottom:24px;max-width:700px">Every prepared civilian should have a dedicated trauma kit staged at home, in their vehicle, and in their range bag. This bundle covers every component of a proper IFAK. Buy them individually or grab a pre-built kit below.</p>
+        <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:1px;background:var(--border);margin-bottom:24px">
+          <div style="background:var(--card2);padding:18px"><div style="font-family:var(--cond);font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:6px">Bleeding Control</div><div style="font-family:var(--cond);font-size:15px;font-weight:700;color:var(--text);margin-bottom:4px">CAT Tourniquet</div><div style="font-size:12px;color:var(--muted);font-weight:300;margin-bottom:12px">Gold standard limb bleeding control</div><a class="kit-link" href="https://amzn.to/4sWso7p" target="_blank" rel="noopener" style="display:block;text-align:center">View on Amazon &rarr;</a></div>
+          <div style="background:var(--card2);padding:18px"><div style="font-family:var(--cond);font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:6px">Hemostatic Gauze</div><div style="font-family:var(--cond);font-size:15px;font-weight:700;color:var(--text);margin-bottom:4px">QuickClot Stop Bleed Gauze</div><div style="font-size:12px;color:var(--muted);font-weight:300;margin-bottom:12px">Accelerates clotting for wound packing</div><a class="kit-link" href="https://amzn.to/4srfCwO" target="_blank" rel="noopener" style="display:block;text-align:center">View on Amazon &rarr;</a></div>
+          <div style="background:var(--card2);padding:18px"><div style="font-family:var(--cond);font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:6px">Chest Wounds</div><div style="font-family:var(--cond);font-size:15px;font-weight:700;color:var(--text);margin-bottom:4px">Chest Seal</div><div style="font-size:12px;color:var(--muted);font-weight:300;margin-bottom:12px">Vented seal for penetrating chest trauma</div><a class="kit-link" href="https://amzn.to/4dwg4Ge" target="_blank" rel="noopener" style="display:block;text-align:center">View on Amazon &rarr;</a></div>
+          <div style="background:var(--card2);padding:18px"><div style="font-family:var(--cond);font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:6px">Trauma Tool</div><div style="font-family:var(--cond);font-size:15px;font-weight:700;color:var(--text);margin-bottom:4px">Medical Shears</div><div style="font-size:12px;color:var(--muted);font-weight:300;margin-bottom:12px">Cut clothing fast to access wounds</div><a class="kit-link" href="https://amzn.to/48lDtGS" target="_blank" rel="noopener" style="display:block;text-align:center">View on Amazon &rarr;</a></div>
+          <div style="background:var(--card2);padding:18px"><div style="font-family:var(--cond);font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:6px">Complete Kit</div><div style="font-family:var(--cond);font-size:15px;font-weight:700;color:var(--text);margin-bottom:4px">SurviveX First Aid Kit</div><div style="font-size:12px;color:var(--muted);font-weight:300;margin-bottom:12px">Pre-packed IFAK covering all major trauma</div><a class="kit-link" href="https://amzn.to/4ebLd1T" target="_blank" rel="noopener" style="display:block;text-align:center">View on Amazon &rarr;</a></div>
+          <div style="background:var(--card2);padding:18px"><div style="font-family:var(--cond);font-size:10px;font-weight:600;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:6px">Full IFAK Pouch</div><div style="font-family:var(--cond);font-size:15px;font-weight:700;color:var(--text);margin-bottom:4px">Lightning X Gunshot IFAK</div><div style="font-size:12px;color:var(--muted);font-weight:300;margin-bottom:12px">Pre-staged gunshot wound trauma kit</div><a class="kit-link" href="https://amzn.to/3O9CG5a" target="_blank" rel="noopener" style="display:block;text-align:center">View on Amazon &rarr;</a></div>
+        </div>
+        <p style="font-size:12px;color:var(--faint);font-style:italic">*As an Amazon Associate I earn from qualifying purchases at no extra cost to you.</p>
+      </div>
+
+      <p class="kit-note">*All prices are estimates and may vary. As an Amazon Associate, I earn from qualifying purchases at no extra cost to you.</p>
+
+      <!-- EBOOK CTA inside kit page -->
+      <div style="background:var(--card);border:1px solid var(--border);padding:32px;text-align:center;margin-top:48px">
+        <div class="sec-label" style="justify-content:center">Go Deeper</div>
+        <h2 class="sec-title" style="margin-bottom:12px">Want the Full Playbook?</h2>
+        <p style="font-size:15px;color:var(--muted);font-weight:300;max-width:480px;margin:0 auto 24px">The Prepared Civilian ebook covers gear selection, threat assessment, home defense, and the mindset that ties it all together.</p>
+        <a class="ebook-btn" href="https://lurkzfirearm.gumroad.com/l/miagx?_gl=1*8kjp8t*_ga*MTUwNDMzNTY2NS4xNzc1MTQ3MzIw*_ga_6LJN6D94N6*czE3NzU3NTgwMDQkbzUkZzEkdDE3NzU3NTgwMDQkajYwJGwwJGgw" target="_blank" rel="noopener">Get the Ebook &rarr;</a>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="logo" id="footer-logo">
+          <div class="logo-mark"></div>
+          <div class="logo-text">PREPARED<span>CITIZEN</span></div>
+        </div>
+        <p>Essential gear, mindset, and preparation for modern civilians. Curated honestly. Tested practically.</p>
+        <p style="font-style:italic;font-size:11px;color:var(--faint);margin-top:10px">As an Amazon Associate, I earn from qualifying purchases.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Gear</h4>
+        <ul>
+          <li><a data-cat="edc">EDC Essentials</a></li>
+          <li><a data-cat="survival">Survival Gear</a></li>
+          <li><a data-cat="medical">Medical</a></li>
+          <li><a data-cat="home">Home Prep</a></li>
+          <li><a data-cat="tactical">Tactical</a></li>
+          <li><a data-cat="maintenance">Gun Maintenance</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Guides</h4>
+        <ul>
+          <li><a data-article="0">Top EDC Items</a></li>
+          <li><a data-article="1">Car Emergency Kit</a></li>
+          <li><a data-article="2">Prepared Civilian Checklist</a></li>
+          <li><a data-article="3">Home Defense Plan</a></li>
+          <li><a data-article="4">Complete EDC Setup</a></li>
+          <li><a data-article="5">How to Build an IFAK</a></li>
+          <li><a data-article="6">Best Weapon Lights</a></li>
+          <li><a data-article="7">EMP Survival Guide</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Site</h4>
+        <ul>
+          <li><a data-page="about">About</a></li>
+          <li><a data-page="guides">All Guides</a></li>
+          <li><a id="footer-yt">YouTube</a></li>
+          <li><a id="footer-tiktok">TikTok</a></li>
+          <li><a id="footer-contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p class="footer-disc">As an Amazon Associate, I earn from qualifying purchases. Product prices and availability are subject to change. Prepared Citizen is not responsible for any product claims made by manufacturers.</p>
+      <div class="footer-copy">&copy; 2025 Prepared Citizen</div>
+    </div>
+  </div>
+</footer>
+
+<script>
+// ─── DATA ────────────────────────────────────────────────
+var PRODUCTS = [
+  {id:1,  cat:"survival",     badge:"Fire Starting",  budget:false, name:"BIC Lighters",          url:"https://amzn.to/3PWADSs", desc:"Windproof triple-jet flame. Works at altitude, in rain, and freezing cold. Refillable butane. The fire-starting tool you can trust when it matters.", rating:4.7, reviews:2847},
+  {id:2,  cat:"survival",     badge:"Top Pick",       budget:false, name:"LifeStraw Personal Water Filter",       url:"https://amzn.to/4vjBn4f", desc:"Filters 1,000 gallons. Removes 99.9999% of bacteria and parasites. No batteries, no moving parts. One of the highest-value survival items you can own.", rating:4.8, reviews:51203},
+  {id:3,  cat:"survival",     badge:"Budget Pick",    budget:true,  name:"Paracord 550 100ft",                    url:"https://amzn.to/3Q0F52u", desc:"Military-spec 7-strand, 550lb tested. Shelter lashing, snares, clothesline, fishing line. Hundreds of field applications. No kit is complete without it.", rating:4.6, reviews:18924},
+  {id:4,  cat:"tactical",     badge:"Tactical Light", budget:false, name:"Streamlight TLR-7x Weapon Light",       url:"https://amzn.to/4veStQV", desc:"500 lumens of rail-mounted illumination. Compact profile, ambidextrous switch. Purpose-built for defensive use with consistent, reliable performance.", rating:4.8, reviews:3201},
+  {id:5,  cat:"edc",          badge:"EDC Light",      budget:false, name:"Olight Arkfeld Pro Ultra",               url:"https://amzn.to/4chQJO4", desc:"Flat-body EDC flashlight with built-in UV and laser. Slim enough for a front pocket. Powerful enough to handle anything your day throws at you.", rating:4.7, reviews:4892},
+  {id:6,  cat:"home",         badge:"Home Essential", budget:false, name:"Emergency Lantern",                      url:"https://amzn.to/4vg66PC", desc:"Reliable area lighting when the grid goes down. Essential for home preparedness kits, power outages, and extended camp situations.", rating:4.5, reviews:1203},
+  {id:7,  cat:"survival",     badge:"Water Safety",   budget:true,  name:"Iodine Water Purification Tablets",     url:"https://amzn.to/4eaYOGE", desc:"Compact backup water purification. Kills bacteria, viruses, and Giardia. Keep a pack in every bag. Lightweight insurance against contaminated water.", rating:4.6, reviews:8847},
+  {id:8,  cat:"edc",          badge:"EDC Classic",    budget:false, name:"Gerber Gear Multi-Tool",                 url:"https://amzn.to/4dBOOWW", desc:"Spring-loaded pliers, wire cutter, knife, file, screwdrivers. One tool that replaces a toolbox in most situations. Earns permanent pocket carry.", rating:4.7, reviews:6234},
+  {id:9,  cat:"survival",     badge:"",               budget:true,  name:"Ferro Rod Fire Starter",                 url:"https://amzn.to/4dx8cUX", desc:"Produces a 5,500 degree spark in any weather. Works wet, works cold, works when a lighter fails. Every survival kit needs a ferro rod as backup ignition.", rating:4.5, reviews:3921},
+  {id:10, cat:"medical",      badge:"First Aid",      budget:false, name:"SurviveX First Aid Kit",                 url:"https://amzn.to/4ebLd1T", desc:"Purpose-built trauma and first aid kit in a compact package. Covers bleeding control, wound care, and burns. Ready before you need it.", rating:4.6, reviews:892},
+  {id:11, cat:"medical",      badge:"Critical Gear",  budget:false, name:"CAT Tourniquet",                         url:"https://amzn.to/4sWso7p", desc:"Combat Application Tourniquet. The gold standard in bleeding control. Used by military and first responders worldwide. Non-negotiable in any serious kit.", rating:4.9, reviews:12043},
+  {id:12, cat:"survival",     badge:"Shelter",        budget:false, name:"Heavy Duty Survival Tarp",               url:"https://amzn.to/4dw7bwl", desc:"Waterproof, tear-resistant shelter solution. Ground cover, lean-to, rain fly. One of the most versatile pieces of kit you can carry.", rating:4.5, reviews:2341},
+  {id:13, cat:"tactical",     badge:"Gear Storage",   budget:false, name:"OneTigris Wall Mount Organizer",         url:"https://amzn.to/4viQjiV", desc:"MOLLE-compatible wall mount panel for organizing your gear. Keep EDC and tactical equipment staged, accessible, and ready at a moment's notice.", rating:4.6, reviews:1829},
+  {id:14, cat:"survival",     badge:"Shelter",        budget:false, name:"Emergency Sleeping Bags",                url:"https://amzn.to/4cfvCf8", desc:"Compact emergency sleeping bags designed to retain body heat in survival situations. Lightweight, waterproof, and packable. Essential for any bug-out or vehicle kit.", rating:4.5, reviews:2103},
+  {id:15, cat:"survival",     badge:"Budget Pick",    budget:true,  name:"Emergency Thermal Blankets",             url:"https://amzn.to/3O7sryg", desc:"Reflects up to 90% of body heat. Weighs almost nothing. Compresses to palm-size. A core component of any 72-hour kit and one of the best value items in preparedness.", rating:4.7, reviews:34021},
+  {id:16, cat:"edc",          badge:"Pocket Light",   budget:false, name:"Olight i Mini 2 Flashlight",             url:"https://amzn.to/3OhJ5Lo", desc:"Ultra-compact keychain flashlight with 50 lumens. Fits on your keyring and goes everywhere you do. The light you always have when you need it most.", rating:4.6, reviews:5632},
+  {id:17, cat:"edc",          badge:"Hands-Free",     budget:false, name:"Headlamp",                               url:"https://amzn.to/3Qtl4lh", desc:"Hands-free illumination for camp, power outages, and fieldwork. Adjustable brightness with long battery life. An EDC essential for prepared civilians.", rating:4.5, reviews:8341},
+  {id:18, cat:"medical",      badge:"Stop Bleed",     budget:false, name:"QuickClot Stop Bleed Gauze",             url:"https://amzn.to/4srfCwO", desc:"Hemostatic gauze that accelerates clotting to stop life-threatening bleeding fast. Used by military and EMS. Non-negotiable in any trauma kit.", rating:4.8, reviews:4102},
+  {id:19, cat:"tactical",     badge:"Weapon Light",   budget:false, name:"Olight PLX Weapon Light",                url:"https://amzn.to/48D6Lkm", desc:"Rail-mounted weapon light with instant-on activation. Compact, durable, and battle-tested. Pairs with any Picatinny or Glock rail platform.", rating:4.7, reviews:2891},
+  {id:20, cat:"tactical",     badge:"EDC Light",      budget:false, name:"Streamlight ProTac Flashlight",          url:"https://amzn.to/48zMBaS", desc:"Dual-fuel tactical flashlight with 1,000 lumens. TEN-TAP programmable switch, IPX7 waterproof. The standard-bearer for professional EDC lighting.", rating:4.8, reviews:11203},
+  {id:21, cat:"tactical",     badge:"Weapon Light",   budget:false, name:"Streamlight TLR-1 HLX",                 url:"https://amzn.to/4sVjg2Z", desc:"1,000 lumen weapon-mounted light with a blinding LED. Full-length MIL-STD rail. The choice of law enforcement and serious civilian defenders.", rating:4.8, reviews:8924},
+  {id:22, cat:"medical",      badge:"Trauma",         budget:false, name:"Chest Seal",                             url:"https://amzn.to/4dwg4Ge", desc:"Vented chest seal for penetrating chest wounds. Allows air to escape while preventing air from entering. Standard gear in every serious trauma kit.", rating:4.7, reviews:2341},
+  {id:23, cat:"edc",          badge:"Hygiene EDC",    budget:true,  name:"DudeWipes On-The-Go",                   url:"https://amzn.to/4mlspPN", desc:"Flushable body wipes for field hygiene. Essential for extended outdoor use, bug-out situations, or any time a shower is not an option.", rating:4.6, reviews:19203},
+  {id:24, cat:"maintenance",  badge:"Gun Care",       budget:false, name:"Gun Cleaning Oil",                       url:"https://amzn.to/4ccYJzB", desc:"High-performance firearm lubricant and protectant. Prevents corrosion, reduces friction, and keeps your defensive tools running reliably when it counts.", rating:4.7, reviews:3421},
+  {id:25, cat:"maintenance",  badge:"Gun Care",       budget:false, name:"Gun Cleaning Wipes",                     url:"https://amzn.to/4sgq6Pj", desc:"Pre-saturated CLP wipes for quick field cleaning and maintenance. Convenient, effective, and mess-free. Keep a pack in your range bag and home kit.", rating:4.5, reviews:2103},
+  {id:26, cat:"survival",     badge:"Food Supply",    budget:false, name:"Meat and Rice Survival Food",            url:"https://amzn.to/47O362V", desc:"High-calorie, long shelf-life survival rations. Protein and carbs in one compact package. The foundation of any serious emergency food supply.", rating:4.4, reviews:891},
+  {id:27, cat:"home",         badge:"Home Essential", budget:false, name:"Raynic Emergency Radio and Charger",     url:"https://amzn.to/41XAyR4", desc:"Multi-power emergency radio with NOAA weather alerts, hand crank, solar, and USB charging. Keeps you informed when the grid goes dark.", rating:4.6, reviews:4231},
+  {id:28, cat:"medical",      badge:"Trauma Tool",    budget:false, name:"Medical Shears",                         url:"https://amzn.to/48lDtGS", desc:"Heavy-duty trauma shears for cutting clothing, seatbelts, and bandages under pressure. Every first aid and trauma kit needs a dedicated pair.", rating:4.7, reviews:12031},
+  {id:29, cat:"edc",          badge:"Hygiene EDC",    budget:true,  name:"100pc Compressed Towels",                url:"https://amzn.to/4mmD7pk", desc:"Compact coin-sized towels that expand with water. Lightweight hygiene and utility solution for bug-out bags, vehicle kits, and field use.", rating:4.5, reviews:6821},
+  {id:30, cat:"survival",     badge:"Fire Starting",  budget:false, name:"Duraflame Firestarter",                  url:"https://amzn.to/4tFQF1G", desc:"All-weather firestarter that lights in wet and windy conditions. Reliable kindling alternative when you need a fire fast and tinder is scarce.", rating:4.6, reviews:2341},
+  {id:31, cat:"survival",     badge:"Camp Tool",      budget:false, name:"CRKT Woods Chogan Axe",                  url:"https://amzn.to/4mgKRsO", desc:"Full-tang camp axe built for serious outdoor work. Splits kindling, clears brush, drives stakes. A purpose-built tool that earns its weight in your kit.", rating:4.7, reviews:1892},
+  {id:32, cat:"survival",     badge:"Camp Tool",      budget:false, name:"Mossy Oak Folding Saw",                  url:"https://amzn.to/4vjTc3b", desc:"Compact folding saw with aggressive-cut blade. Fells small trees, cuts limbs for shelter, and processes firewood. Lightweight alternative to a hatchet.", rating:4.5, reviews:3021},
+  {id:33, cat:"home",         badge:"Power Backup",   budget:false, name:"Jackery Portable Power Station",         url:"https://amzn.to/47RNBXT", desc:"Portable power station for grid-down situations. Charges devices, runs small appliances, and powers medical equipment during outages.", rating:4.8, reviews:7234},
+  {id:34, cat:"survival",     badge:"Fire Starting",  budget:true,  name:"Stormproof Match Kit",                   url:"https://amzn.to/4mkeitW", desc:"Waterproof, windproof matches that burn for up to 15 seconds. Lights in rain, snow, and high wind. Carry a kit in every bag as your last-resort fire option."},
+  {id:35, cat:"medical", badge:"IFAK Kit", budget:false, name:"Lightning X Gunshot IFAK Kit", url:"https://amzn.to/3O9CG5a", rating:4.7, reviews:1203, desc:"Pre-packed gunshot wound IFAK with tourniquet, chest seal, hemostatic gauze, and pressure dressing. Purpose-built for penetrating trauma. The kit that belongs in every vehicle, range bag, and home."},
+  {id:36, cat:"medical", badge:"IFAK Pouch", budget:false, name:"Carlebben EMT Pouch IFAK", url:"https://amzn.to/4tIX3oV", rating:4.6, reviews:892, desc:"Modular MOLLE-compatible IFAK pouch with organized layout for quick access under stress. Attach to your belt, bag, or plate carrier. Empty or staged — your call."},
+  {id:37, cat:"medical", badge:"Radiation Prep", budget:false, name:"Potassium Iodide Tablets", url:"https://amzn.to/4sJcqgh", rating:4.5, reviews:2341, desc:"FDA-approved potassium iodide tablets for thyroid protection in nuclear or radiological emergencies. Store indefinitely. The preparedness item most people don't think about until it's too late."},
+  {id:38, cat:"home", badge:"EMP Prep", budget:false, name:"Faraday Bags EMP Protection", url:"https://amzn.to/3NTI1NV", rating:4.7, reviews:3102, desc:"Military-grade Faraday bags that shield electronics from EMP, CME, and RFID scanning. Protect phones, radios, hard drives, and backup power banks from grid-down scenarios."},
+  {id:39, cat:"home", badge:"Water Storage", budget:false, name:"5-Gallon Water Jugs", url:"https://amzn.to/4cBmYc8", rating:4.6, reviews:4521, desc:"Heavy-duty BPA-free 5-gallon water storage containers. The foundation of home water prep. Store, rotate, and access clean water when municipal supply fails."},
+  {id:40, cat:"edc", badge:"Power Bank", budget:false, name:"Anker Battery Bank", url:"https://amzn.to/4edzPm4", rating:4.8, reviews:18203, desc:"High-capacity Anker power bank keeps your phone, lights, and gear charged off-grid. Compact enough for daily carry, powerful enough for extended outages. EDC non-negotiable."},
+  {id:41, cat:"survival", badge:"Budget Pick", budget:true, name:"Emergency Rain Poncho", url:"https://amzn.to/3NRK19q", rating:4.5, reviews:6721, desc:"Compact disposable emergency poncho that stuffs into any pack or pocket. Waterproof protection from rain and wind when you have nothing else. Keep one in every bag."},
+  {id:42, cat:"survival", badge:"Budget Pick", budget:true, name:"HotHands Hand Warmers", url:"https://amzn.to/47PCGxL", rating:4.7, reviews:24103, desc:"Air-activated hand warmers that deliver up to 10 hours of heat. Cold kills dexterity and decision-making. Keep a pack in your kit, vehicle, and range bag year-round."},
+  {id:43, cat:"survival", badge:"Budget Pick", budget:true, name:"Duck Tape", url:"https://amzn.to/4vn5Zlh", rating:4.6, reviews:11203, desc:"Heavy-duty duck tape for field repairs, shelter building, gear fixes, and improvised solutions. One of the most versatile items in any kit. You'll always find a use for it."},
+  {id:44, cat:"survival", badge:"Budget Pick", budget:true, name:"Glow Sticks", url:"https://amzn.to/3OyJ1Hn", rating:4.5, reviews:8921, desc:"Chemical glow sticks for signaling, area marking, and low-profile illumination. No batteries, no noise, no heat signature. Pack a handful in every kit."},
+  {id:45, cat:"edc", badge:"Cold Weather", budget:false, name:"Balaclava Face Mask", url:"https://amzn.to/4vrwoyG", rating:4.6, reviews:3421, desc:"Tactical balaclava for cold weather ops, range use, and outdoor work. Wind and cold protection for your face and neck when temperatures drop and you still need to operate."},
+  {id:46, cat:"edc", badge:"Cold Weather", budget:false, name:"Tactical Gloves", url:"https://amzn.to/4mkGflF", rating:4.7, reviews:5203, desc:"Durable tactical gloves with touchscreen compatibility. Protect your hands without sacrificing dexterity. Essential for range days, outdoor work, and cold-weather EDC."},
+  {id:47, cat:"tactical", badge:"Red Dot", budget:false, name:"Holosun 507 Comp Red Dot", url:"https://amzn.to/47QOX52", rating:4.8, reviews:4892, desc:"Competition and carry-grade red dot with solar failsafe and multi-reticle system. Holosun 507 Comp delivers duty-level reliability at a price that leaves room for ammo."},
+  {id:48, cat:"tactical", badge:"Red Dot", budget:false, name:"Sig Sauer Romeo 5 Red Dot", url:"https://amzn.to/4cAfOF7", rating:4.7, reviews:7103, desc:"1x20mm red dot with MOTAC motion-activated illumination. Mounts on any Picatinny rail. The Romeo 5 is one of the best entry-level red dots on the market — period."},
+  {id:49, cat:"home", badge:"Home Security", budget:false, name:"Biometric Gun Safe", url:"https://amzn.to/4dEHsSq", rating:4.7, reviews:3821, desc:"Quick-access biometric gun safe with fingerprint reader, backup key, and silent alarm. Bolts to furniture or wall. Keep your defensive firearm staged, secure, and accessible only to you."},
+  {id:50, cat:"survival", badge:"Food Storage", budget:false, name:"Mountain House Chili Mac with Beef", url:"https://amzn.to/4vrwWVg", rating:4.8, reviews:12043, desc:"Freeze-dried chili mac with beef. Just add hot water — ready in minutes. 30-year shelf life. One of the best-tasting long-term survival meals available. Stock it before you need it."},
+  {id:51, cat:"survival", badge:"Food Storage", budget:false, name:"Mountain House Freeze Dried Food", url:"https://amzn.to/41VFPIT", rating:4.8, reviews:18924, desc:"Variety pack of Mountain House freeze-dried meals with a 30-year shelf life. Lightweight, calorie-dense, and requires only water. The gold standard in emergency food storage."},
+  {id:52, cat:"edc", badge:"EDC Knife", budget:false, name:"Spyderco Tenacious Folding Knife", url:"https://amzn.to/4vlYxaa", rating:4.8, reviews:9203, desc:"Full flat-ground G-10 handle with Spyderco's signature thumb hole opener. The Tenacious punches well above its price point — sharp, reliable, and built to last. A top EDC knife recommendation."},
+  {id:53, cat:"survival", badge:"Survival Knife", budget:false, name:"Gerber Ultimate Survival Knife", url:"https://amzn.to/3OjYCdE", rating:4.7, reviews:14821, desc:"Full-tang drop-point blade with rubberized grip, integrated fire starter, sharpener, and survival whistle. Everything you need in one kit. Gerber's most complete field survival knife."},
+  {id:54, cat:"maintenance", badge:"Hearing Protection", budget:false, name:"Walkers Razor Slim Electronic Ear Protection", url:"https://amzn.to/3NUwTjR", rating:4.7, reviews:18203, desc:"Electronic ear muffs that amplify ambient sound while instantly blocking harmful noise above 85dB. Slim profile fits behind rifle stocks. The range essential that protects your hearing without sacrificing situational awareness."},
+  {id:55, cat:"maintenance", badge:"Cleaning Kit",       budget:false, name:"Handgun Cleaning Kit",                         url:"https://amzn.to/4soeU3e", rating:4.6, reviews:6821,  desc:"Complete handgun cleaning kit with bore brush, patches, cleaning rod, and solvent. Everything you need to keep your defensive pistol running clean and reliable. Compact enough for a range bag."},
+  {id:56, cat:"maintenance", badge:"Elite Kit",          budget:false, name:"Gloryfire Elite Gun Cleaning Kit",              url:"https://amzn.to/4cgQvqu", rating:4.7, reviews:9203,  desc:"Professional-grade universal cleaning kit with 28-piece brass rod system, bore brushes for multiple calibers, and carrying case. Built for serious shooters who maintain multiple firearms."}
+
+,
+,
+
+];
+
+var CAT_LABELS = {edc:"Everyday Carry", survival:"Survival Gear", home:"Home Preparedness", tactical:"Tactical Equipment", medical:"Medical & Trauma", maintenance:"Gun Maintenance"};
+var CAT_ORDER  = ["edc","survival","medical","home","tactical","maintenance"];
+
+var ARTICLES = [
+  {
+    id:0, title:"Top Must-Have EDC Items for 2025", tag:"EDC", date:"Oct 28, 2025", icon:"&#128294;",
+    excerpt:"Your everyday carry setup should be intentional. These items cover the most common real-world scenarios a prepared civilian faces.",
+    prods:[
+      {num:"01", name:"Olight Arkfeld Pro Ultra", url:"https://amzn.to/4chQJO4", desc:"Flat-body EDC flashlight with UV and laser. Slim enough for a front pocket, powerful enough for anything."},
+      {num:"02", name:"Gerber Gear Multi-Tool",   url:"https://amzn.to/4dBOOWW", desc:"Spring-loaded pliers, wire cutter, knife, file, screwdrivers. One tool that replaces a toolbox."}
+    ],
+    intro:"EDC is not about carrying more. It is about carrying smarter. These items address the highest-probability scenarios you will encounter.",
+    sections:[
+      {h:"The Core EDC Loadout", i:0},
+      {h:"Multi-Tool", i:1},
+      {h:"Rounding Out the Kit", extra_only:"Quality pocket knife, phone battery pack, paracord bracelet, cash in small bills, a lighter, a glass breaker, and compact first aid. Together these cover vehicle emergencies, power loss, small repairs, and medical situations."}
+    ]
+  },,
+
+  {
+    id:1, title:"What to Put in Your Car Emergency Kit", tag:"Vehicle Prep", date:"Apr 9, 2026", icon:"&#128663;",
+    excerpt:"Your car is your most likely emergency scenario. Most people have nothing in theirs. Here is exactly what belongs in every vehicle — and why.",
+    prods:[
+      {num:"01", name:"Anker Battery Bank",              url:"https://amzn.to/4edzPm4", desc:"A dead phone during a breakdown or emergency is a serious problem. Keep a fully charged high-capacity bank in your glovebox at all times."},
+      {num:"02", name:"Gerber Gear Multi-Tool",          url:"https://amzn.to/4dBOOWW", desc:"Glass breaker, seatbelt cutter, pliers, knife — the multi-tool covers nearly every vehicle emergency scenario in one pocket-sized package."},
+      {num:"03", name:"Headlamp",                        url:"https://amzn.to/3Qtl4lh", desc:"Hands-free lighting for roadside tire changes, hood checks, and signaling. Far more useful than a flashlight when you need both hands."},
+      {num:"04", name:"SurviveX First Aid Kit",          url:"https://amzn.to/4ebLd1T", desc:"Accidents happen on the road. A compact trauma kit covering bleeding control and wound care belongs in every vehicle without exception."},
+      {num:"05", name:"CAT Tourniquet",                  url:"https://amzn.to/4sWso7p", desc:"Traumatic injuries from vehicle accidents can cause life-threatening bleeding. A staged tourniquet within reach can save a life in under 60 seconds."},
+      {num:"06", name:"Emergency Thermal Blankets",      url:"https://amzn.to/3O7sryg", desc:"If you break down in cold weather and help is hours away, a thermal blanket is the difference between discomfort and hypothermia."},
+      {num:"07", name:"LifeStraw Personal Water Filter", url:"https://amzn.to/4vjBn4f", desc:"If you are stranded for hours or days, access to water becomes critical. A LifeStraw weighs nothing and fits anywhere."},
+      {num:"08", name:"HotHands Hand Warmers",           url:"https://amzn.to/47PCGxL", desc:"Cold hands lose dexterity fast. Pack a few pairs for winter breakdowns, changing tires in freezing temperatures, or extended waits for help."},
+      {num:"09", name:"BIC Lighters",                    url:"https://amzn.to/3PWADSs", desc:"Fire for signaling, warmth, and light. Keep two in your kit. Lighters are the simplest and most reliable ignition source you can carry."},
+      {num:"10", name:"Glow Sticks",                     url:"https://amzn.to/3OyJ1Hn", desc:"Road flares without the fire hazard. Use them to mark your vehicle on a dark highway and signal for help. Keep a handful in your trunk."}
+    ],
+    intro:"Your car is statistically the most likely place an emergency will find you. A breakdown, accident, or being stranded in bad weather can turn dangerous fast — especially if you have nothing with you. This is exactly what belongs in every vehicle.",
+    sections:[
+      {h:"Power — Keep Your Phone Alive", i:0},
+      {h:"Tools — Handle Any Situation", i:1},
+      {h:"Light — See and Be Seen", i:2},
+      {h:"Medical — Accidents Happen", i:3},
+      {h:"Tourniquet — Non-Negotiable", i:4},
+      {h:"Warmth — Cold Kills Quietly", i:5},
+      {h:"Water — Hydration if Stranded", i:6},
+      {h:"Hand Warmers — Maintain Dexterity", i:7},
+      {h:"Fire — Signal and Survive", i:8},
+      {h:"Glow Sticks — Roadside Safety", i:9},
+      {h:"The Bottom Line", extra_only:"A complete car kit costs under $150 and takes up less space than a shoebox. The cost of not having one is potentially your life or someone else's. Build it this week, stage it in your vehicle, and forget about it until you need it."}
+    ]
+  },,
+
+  {
+    id:2, title:"The Prepared Civilian Checklist — Are You Ready?", tag:"Checklist", date:"Apr 9, 2026", icon:"&#9989;",
+    excerpt:"A honest self-assessment of your preparedness level across every major category — with the exact gear to fill every gap.",
+    prods:[
+      {num:"01", name:"LifeStraw Personal Water Filter",       url:"https://amzn.to/4vjBn4f",  desc:"Backup water filtration when stored water runs out or you are away from home."},
+      {num:"02", name:"5 Gallon Water Jugs",                   url:"https://amzn.to/4cBmYc8",  desc:"Home water storage foundation. Target 1 gallon per person per day minimum."},
+      {num:"03", name:"Mountain House Freeze Dried Food",      url:"https://amzn.to/41VFPIT",  desc:"30-year shelf life emergency food supply. Store and forget until needed."},
+      {num:"04", name:"Raynic Emergency Radio and Charger",    url:"https://amzn.to/41XAyR4",  desc:"NOAA weather alerts and grid-down communication with multiple power sources."},
+      {num:"05", name:"Jackery Portable Power Station",        url:"https://amzn.to/47RNBXT",  desc:"Extended power backup for devices and medical equipment during outages."},
+      {num:"06", name:"SurviveX First Aid Kit",                url:"https://amzn.to/4ebLd1T",  desc:"Trauma-ready first aid kit covering the most common emergency scenarios."},
+      {num:"07", name:"CAT Tourniquet",                        url:"https://amzn.to/4sWso7p",  desc:"Gold standard bleeding control. Every home and vehicle kit needs one."},
+      {num:"08", name:"Biometric Gun Safe",                    url:"https://amzn.to/4dEHsSq",  desc:"Secure, fast-access storage for your home defense firearm."},
+      {num:"09", name:"Faraday Bags EMP Protection",           url:"https://amzn.to/3NTI1NV",  desc:"Protect critical electronics from EMP and solar events."},
+      {num:"10", name:"Potassium Iodide Tablets",              url:"https://amzn.to/4sJcqgh",  desc:"Thyroid protection in nuclear or radiological emergencies. Store indefinitely."}
+    ],
+    intro:"Most people think they are more prepared than they are. This checklist is a honest assessment across every major category. Work through it section by section and fill the gaps with the right gear.",
+    sections:[
+      {h:"Water — Do You Have Enough?", i:1, extra:"Rule: 1 gallon per person per day. Minimum 3-day supply at home, ideally 2 weeks. Do you have stored water AND a filtration backup?"},
+      {h:"Water Filtration Backup", i:0},
+      {h:"Food — Can You Feed Your Family for 72 Hours?", i:2, extra:"Shelf-stable, calorie-dense, easy to prepare. Freeze-dried is the gold standard for long-term storage."},
+      {h:"Communication — Can You Get Information Off-Grid?", i:3, extra:"When the grid goes down, your phone dies within 24 hours and cell towers follow. A hand-crank radio is non-negotiable."},
+      {h:"Power — Can You Run Essentials?", i:4, extra:"Phones, medical devices, lights, radios. A portable power station extends your operational window dramatically."},
+      {h:"Medical — Are You Ready for Trauma?", i:5},
+      {h:"Bleeding Control — The Number One Killer in Trauma", i:6, extra:"Uncontrolled bleeding kills in minutes. A tourniquet and the knowledge to use it is more important than any other medical supply."},
+      {h:"Home Security — Is Your Firearm Accessible but Secure?", i:7},
+      {h:"EMP/Grid-Down Protection", i:8, extra:"An EMP or major solar event would destroy unshielded electronics. Faraday protection for backup devices, radios, and hard drives is cheap insurance."},
+      {h:"Nuclear Preparedness — The Item Most People Skip", i:9},
+      {h:"Your Honest Score", extra_only:"If you checked every box above, you are ahead of 95% of the population. If you have gaps — fill them one at a time, starting with water, then food, then medical, then power, then security. Preparedness is not a single purchase. It is a system built over time."}
+    ]
+  },,
+
+  {
+    id:3, title:"How to Build a Home Defense Plan from Scratch", tag:"Home Defense", date:"Apr 9, 2026", icon:"&#127968;",
+    excerpt:"A firearm alone is not a home defense plan. Here is how to build a complete layered defense system from the outside in.",
+    prods:[
+      {num:"01", name:"Biometric Gun Safe",                url:"https://amzn.to/4dEHsSq",  desc:"Fast-access biometric safe keeps your home defense firearm staged, secure, and accessible only to you in seconds."},
+      {num:"02", name:"Streamlight TLR-1 HLX",            url:"https://amzn.to/4sVjg2Z",  desc:"1,000 lumen weapon-mounted light. Identifying a threat before engaging is non-negotiable. The TLR-1 HLX is the standard."},
+      {num:"03", name:"Holosun 507 Comp Red Dot",         url:"https://amzn.to/47QOX52",  desc:"Faster target acquisition under stress. A red dot on your home defense firearm is a force multiplier in low-light, high-stress situations."},
+      {num:"04", name:"Olight Arkfeld Pro Ultra",          url:"https://amzn.to/4chQJO4",  desc:"A handheld light for clearing rooms and searching without flagging everything with a weapon. Carry one separate from your firearm."},
+      {num:"05", name:"SurviveX First Aid Kit",            url:"https://amzn.to/4ebLd1T",  desc:"If a defensive encounter goes bad, you need to treat injuries fast. Stage a kit in the same location as your firearm."},
+      {num:"06", name:"CAT Tourniquet",                    url:"https://amzn.to/4sWso7p",  desc:"Extremity wounds are the most survivable if treated immediately. A CAT tourniquet staged with your kit can save a life."},
+      {num:"07", name:"Chest Seal",                        url:"https://amzn.to/4dwg4Ge",  desc:"For penetrating chest wounds. Stage one with your trauma kit. Know how to apply it before you ever need it."},
+      {num:"08", name:"Raynic Emergency Radio and Charger",url:"https://amzn.to/41XAyR4",  desc:"During a home defense scenario, you need situational awareness beyond your walls. A radio keeps you informed when comms go down."},
+      {num:"09", name:"Faraday Bags EMP Protection",       url:"https://amzn.to/3NTI1NV",  desc:"Protect backup electronics and communication devices from EMP or grid-down events that could precede a breakdown in civil order."},
+      {num:"10", name:"Spyderco Tenacious Folding Knife",  url:"https://amzn.to/4vlYxaa",  desc:"A backup tool when your firearm is not accessible. Every layer of your defense system should have a close-quarters backup option."}
+    ],
+    intro:"A firearm is one tool in a home defense system — not the entire system. True home defense is layered, planned, and practiced before the moment arrives. Here is how to build it correctly from the outside in.",
+    sections:[
+      {h:"Layer 1 — Deterrence", extra_only:"Most threats bypass homes that look difficult. Lighting, visible security cameras, solid door hardware, and a dog eliminate the majority of opportunistic threats before they start. These cost almost nothing."},
+      {h:"Layer 2 — Detection", extra_only:"You need to know someone is in your home before they reach you. Door and window alarms, motion-activated lights, and a dog on the inside give you time. Time is everything in a home defense scenario."},
+      {h:"Layer 3 — Your Firearm — Stage It Correctly", i:0, extra:"Your home defense firearm is useless in a locked safe across the house. It needs to be secured but accessible within seconds. A biometric safe solves this. Stage it where you sleep."},
+      {h:"Layer 4 — Weapon Light — You Must Identify Your Target", i:1, extra:"You cannot shoot what you cannot see. You cannot shoot what you cannot identify. A weapon-mounted light is not optional on a home defense firearm — it is a safety requirement."},
+      {h:"Optics — Red Dots Under Stress", i:2, extra:"In a high-stress home defense scenario, fine motor skills degrade. A red dot allows faster, more accurate target acquisition with a degraded grip and shaking hands."},
+      {h:"Handheld Light — Keep One Separate", i:3, extra:"Never search your home with only a weapon-mounted light. You will flag everything you look at. Keep a dedicated handheld light for searching."},
+      {h:"Layer 5 — Trauma Care — Prepare for the Worst", i:4},
+      {h:"Tourniquet — Stage It With Your Firearm", i:5},
+      {h:"Chest Seal — Complete Your Trauma Kit", i:6},
+      {h:"Layer 6 — Communication and Situational Awareness", i:7},
+      {h:"EMP and Grid-Down Considerations", i:8},
+      {h:"Layer 7 — Secondary Weapons", i:9, extra:"If your firearm is inaccessible or malfunctions, a blade is your next option. A quality folding knife on your person at all times is the final layer of your personal defense system."},
+      {h:"The Plan — Write It Down", extra_only:"A defense plan that only exists in your head will fail under stress. Write it down. Designate a safe room. Set a rally point for family members. Practice it. Run a dry walkthrough at least once a month. The plan matters more than the gear."}
+    ]
+  },,
+
+  {
+    id:4, title:"The Complete EDC Setup Guide for 2025", tag:"EDC", date:"Apr 9, 2026", icon:"&#128079;",
+    excerpt:"A purpose-built everyday carry loadout covering light, tools, blades, medical, power, and hygiene — with every item linked to Amazon.",
+    prods:[
+      {num:"01", name:"Spyderco Tenacious Folding Knife",  url:"https://amzn.to/4vlYxaa",  desc:"The cornerstone of any EDC loadout. Sharp, reliable, and legal to carry in most jurisdictions. Full flat grind G-10 handle. The best folding knife at this price point."},
+      {num:"02", name:"Olight Arkfeld Pro Ultra",          url:"https://amzn.to/4chQJO4",  desc:"Flat-body flashlight with UV and laser in a pocket-friendly form factor. 1,000 lumens when you need it, slim enough to forget it is there."},
+      {num:"03", name:"Olight i Mini 2 Flashlight",        url:"https://amzn.to/3OhJ5Lo",  desc:"Keychain-sized 50-lumen light that is always with you. When your main light is not accessible, this is. Small enough to clip to any keyring."},
+      {num:"04", name:"Gerber Gear Multi-Tool",            url:"https://amzn.to/4dBOOWW",  desc:"Pliers, wire cutter, knife, file, screwdrivers, and more. The multi-tool handles the tool needs your knife cannot. Non-negotiable in a complete EDC kit."},
+      {num:"05", name:"Anker Battery Bank",                url:"https://amzn.to/4edzPm4",  desc:"A dead phone is a useless phone. A high-capacity bank in your bag or pocket means you never lose communication because of a dead battery."},
+      {num:"06", name:"Headlamp",                         url:"https://amzn.to/3Qtl4lh",  desc:"Hands-free illumination for when a pocket flashlight is not enough. Keep one in your bag. You will use it more than you expect."},
+      {num:"07", name:"Balaclava Face Mask",               url:"https://amzn.to/4vrwoyG",  desc:"Cold weather protection for your face and neck. Doubles as a concealment option in cold environments. Lightweight enough to keep in any jacket pocket."},
+      {num:"08", name:"Tactical Gloves",                   url:"https://amzn.to/4mkGflF",  desc:"Protect your hands without losing dexterity. Touchscreen compatible. Essential for cold weather carry and any hands-on work in the field."},
+      {num:"09", name:"DudeWipes On-The-Go",               url:"https://amzn.to/4mlspPN",  desc:"Field hygiene when a shower is not available. Extended outdoor days, range days, or grid-down situations — cleanliness has direct impact on health and morale."},
+      {num:"10", name:"QuickClot Stop Bleed Gauze",        url:"https://amzn.to/4srfCwO",  desc:"Hemostatic gauze for life-threatening bleeding. Compact enough for a jacket pocket. If you carry a knife, carry something to treat a knife wound."}
+    ],
+    intro:"EDC is not about carrying everything — it is about carrying the right things. A complete everyday carry setup addresses light, tools, blades, power, medical, and environmental protection. This is the loadout we recommend for any prepared civilian in 2025.",
+    sections:[
+      {h:"The Blade — Your Primary Tool", i:0, extra:"A quality folding knife is the single most useful item you can carry daily. Open boxes, cut cordage, prepare food, or defend yourself as a last resort. Carry one every day."},
+      {h:"Primary Light — Arkfeld Pro Ultra", i:1, extra:"1,000 lumens of flat-body EDC. The Arkfeld Pro Ultra has built-in UV for checking documents and currency, a green laser for pointing, and enough output to temporarily blind a threat."},
+      {h:"Backup Light — Always on Your Keys", i:2, extra:"The iMini 2 stays on your keyring so you always have light even when your bag is not with you. Never be without a light source."},
+      {h:"Multi-Tool — Fill the Gaps", i:3, extra:"Your knife handles cutting. Your multi-tool handles everything else — loose screws, stripped wires, bent metal, stuck bolts. Carry both."},
+      {h:"Power — Keep Your Phone Alive", i:4, extra:"Your phone is your primary communication, navigation, and emergency device. A dead phone during a crisis is a serious liability. Keep a bank charged and with you."},
+      {h:"Hands-Free Light — For When You Need Both Hands", i:5},
+      {h:"Cold Weather — Face and Hand Protection", i:6},
+      {h:"Gloves — Protect Your Hands", i:7, extra:"Your hands are your most important tool. Protect them. Tactical gloves with touchscreen compatibility mean you never have to remove them to use your phone."},
+      {h:"Hygiene — Often Overlooked, Always Needed", i:8},
+      {h:"Compact Medical — If You Carry a Blade, Carry This", i:9, extra:"Hemostatic gauze takes up almost no space and can stop a life-threatening bleed. If you carry a knife — for any reason — carry something to treat a wound."},
+      {h:"Building Your Kit Over Time", extra_only:"You do not need to buy everything at once. Start with the blade, a light, and the battery bank. Add the multi-tool and medical next. Then build out cold weather and hygiene over time. A complete EDC kit built over 2-3 months is far better than an incomplete one bought in a panic."}
+    ]
+  }
+,
+  {
+    id:5, title:"How to Build an IFAK: The Complete Civilian Guide", tag:"Medical", date:"Apr 10, 2026", icon:"&#128138;",
+    excerpt:"An IFAK is not a box of Band-Aids. It is a purpose-built trauma kit designed to keep you alive until EMS arrives. Here is everything you need to know to build one correctly.",
+    prods:[
+      {num:"01", name:"CAT Tourniquet",                url:"https://amzn.to/4sWso7p",  desc:"The Combat Application Tourniquet is the gold standard for limb bleeding control. Windlass design allows one-handed application. Apply high and tight, tighten until bleeding stops, write the time on the tourniquet."},
+      {num:"02", name:"QuickClot Stop Bleed Gauze",    url:"https://amzn.to/4srfCwO",  desc:"Hemostatic gauze impregnated with kaolin to accelerate clotting. Used for wound packing on junctional and torso wounds where a tourniquet cannot be applied. Pack the wound tightly, apply direct pressure for 3 minutes minimum."},
+      {num:"03", name:"Chest Seal",                    url:"https://amzn.to/4dwg4Ge",  desc:"Vented chest seal for open pneumothorax. The vented design allows air to escape the chest cavity while preventing outside air from being sucked in. Apply over the wound on clean skin. Carry two for entry and exit wounds."},
+      {num:"04", name:"Medical Shears",                url:"https://amzn.to/48lDtGS",  desc:"Trauma shears cut clothing away from the wound site fast. The blunt tip prevents accidental injury to the patient. Essential for accessing wounds under gear, uniforms, and heavy clothing."},
+      {num:"05", name:"SurviveX First Aid Kit",         url:"https://amzn.to/4ebLd1T",  desc:"A pre-packed trauma kit covering the core IFAK components in an organized, ready-to-deploy pouch. Ideal as a staged home or vehicle kit, or as a base to supplement with individual items."},
+      {num:"06", name:"Lightning X Gunshot IFAK Kit",  url:"https://amzn.to/3O9CG5a",  desc:"Purpose-built gunshot wound IFAK with tourniquet, hemostatic gauze, chest seal, and pressure dressing pre-staged and ready to deploy. Built specifically for scenarios most relevant to armed civilians."},
+      {num:"07", name:"Carlebben EMT Pouch IFAK",      url:"https://amzn.to/4tIX3oV",  desc:"MOLLE-compatible modular IFAK pouch for staging your individual components. Attaches to a belt, plate carrier, or pack. If you are building your own IFAK from scratch, this is where it lives."}
+    ],
+    intro:"An Individual First Aid Kit is not a box of Band-Aids. It is a purpose-built trauma kit designed to address injuries that kill people in the first minutes after a serious incident, before EMS arrives. This guide covers what an IFAK is, what goes in it, how to use it, and what the MARCH protocol means for civilians who carry one.",
+    sections:[
+      {h:"What Is an IFAK?", extra_only:"IFAK stands for Individual First Aid Kit, a term that originated in military medicine. Unlike a standard first aid kit focused on minor injuries, an IFAK is built for trauma. It prioritizes the injuries that kill people fastest: massive hemorrhage, compromised airway, and open chest wounds. After September 11th, battlefield data showed that more than 90 percent of combat deaths were caused by hemorrhage — preventable bleeding. That data changed how trauma kits are built. The same principles now apply to civilians, law enforcement, and anyone who understands that emergencies do not wait for paramedics."},
+      {h:"The MARCH Protocol", extra_only:"MARCH is the trauma treatment framework developed by US Special Operations Forces and adopted across military and civilian emergency medicine. M stands for Massive Hemorrhage. A stands for Airway. R stands for Respiration. C stands for Circulation. H stands for Hypothermia and Head Injury. This order is intentional. Massive bleeding kills faster than airway obstruction, which kills faster than circulation problems. Every decision you make in a trauma situation should follow this sequence. Do not move to the next step until the current one is addressed."},
+      {h:"M — Massive Hemorrhage: Stop the Bleed First", i:0, extra:"Uncontrolled bleeding is the number one preventable cause of traumatic death. A limb wound with a severed artery can kill in under three minutes. For extremity wounds apply a tourniquet immediately. Apply it high and tight, above the wound, tighten until the bleeding stops, and write the time of application on the tourniquet. For wounds to the torso, neck, or groin where a tourniquet cannot be applied, pack the wound with hemostatic gauze. Push the gauze deep into the wound cavity and apply firm direct pressure for a minimum of 3 minutes."},
+      {h:"Wound Packing with Hemostatic Gauze", i:1},
+      {h:"R — Respiration: Seal Chest Wounds Immediately", i:2, extra:"A penetrating chest wound can cause a tension pneumothorax, where air accumulates in the chest cavity and collapses the lung. Left untreated it causes cardiac arrest. Signs include difficulty breathing, a sucking or bubbling sound at the wound, and deteriorating mental status. A vented chest seal allows trapped air to escape while preventing outside air from being pulled back in. Apply it over the wound on clean, dry skin. If there is an exit wound, apply a second seal. Always carry two."},
+      {h:"Cut to Access: Medical Shears", i:3, extra:"You cannot treat what you cannot see. Medical shears cut through clothing, gear, and heavy fabric without injuring the patient. In a trauma situation you do not unbutton shirts — you cut. Every IFAK needs a dedicated pair of shears."},
+      {h:"Pre-Built Option: SurviveX First Aid Kit", i:4},
+      {h:"Pre-Built Option: Lightning X Gunshot IFAK", i:5},
+      {h:"Custom Build: MOLLE Pouch and Individual Components", i:6, extra:"Start with a quality MOLLE pouch and stage your items in order of use: tourniquet accessible first, then gauze, then chest seal, then shears and gloves. Label every compartment. Practice accessing items blindfolded. Under stress you revert to muscle memory — and muscle memory requires repetition."},
+      {h:"Where to Stage Your IFAK", extra_only:"An IFAK you cannot reach in seconds is not an IFAK — it is a storage container. Stage your kit where you can access it with either hand, even when injured. On your belt or vest in a MOLLE pouch. Under the seat or in the door pocket of your vehicle. On your nightstand next to your home defense firearm. At your range bag. The tourniquet should be accessible within 30 seconds with one hand. Many professionals stage the tourniquet on the outside of their kit for fastest access."},
+      {h:"H — Hypothermia: The Overlooked Killer", extra_only:"Hypothermia is part of what trauma medicine calls the lethal triad — hypothermia, acidosis, and coagulopathy. Blood loss alone can cause a drop in core body temperature regardless of the ambient temperature. A casualty who is bleeding is also at immediate risk of hypothermia. Carry an emergency thermal blanket in your IFAK. As soon as hemorrhage is controlled, cover the casualty to prevent heat loss."},
+      {h:"The Most Important Thing: Training", extra_only:"Gear without training is just weight. Every item in your IFAK requires hands-on practice to use effectively under stress. Take a Stop the Bleed course — it is free, takes 2 hours, and teaches tourniquet application and wound packing. Practice applying your tourniquet one-handed, eyes closed, against a timer. The IFAK is the tool. You are the weapon."}
+    ]
+  },
+  {
+    id:6, title:"Best Weapon Lights for Home Defense", tag:"Tactical", date:"Apr 10, 2026", icon:"&#128294;",
+    excerpt:"A weapon light is not an accessory. It is a safety requirement. You cannot legally shoot what you cannot positively identify. Every weapon light reviewed and compared.",
+    prods:[
+      {num:"01", name:"Streamlight TLR-7x Weapon Light", url:"https://amzn.to/4veStQV", desc:"500 lumens, 5,000 candela. Built for compact pistols. Dual-fuel: rechargeable SL-B9 or CR123A. IPX7 waterproof. Best holster ecosystem of any compact light. The standard for concealed carry and compact home defense pistols."},
+      {num:"02", name:"Streamlight TLR-1 HLX",           url:"https://amzn.to/4sVjg2Z", desc:"1,000 lumens, 20,000 candela. The full-size home defense standard. Used by law enforcement and military worldwide. Front-loading battery access means you never remove the light to change batteries. Independent testing showed it maintained 1,138 lumens at 1.5 minutes."},
+      {num:"03", name:"Olight PLX Weapon Light",         url:"https://amzn.to/48D6Lkm", desc:"Rail-mounted light with magnetic USB charging. Strong output for its price point. Compatible with Picatinny and Glock rails. Trade-off vs. Streamlight: fewer holster options. Best for a home defense pistol that stays staged and never gets holstered."},
+      {num:"04", name:"Streamlight ProTac Flashlight",   url:"https://amzn.to/48zMBaS", desc:"1,000 lumens handheld tactical light. TEN-TAP programmable. Use this separate from your firearm for room clearing — never search with only a weapon-mounted light. Keep one staged next to your home defense firearm."}
+    ],
+    intro:"Most home defense incidents happen in low-light conditions. A firearm without a light is a liability. You cannot legally or morally shoot what you cannot positively identify. A weapon-mounted light is not an accessory — it is the component that makes your home defense setup complete and defensible. Here is every light in our catalog reviewed and compared.",
+    sections:[
+      {h:"Why a Weapon Light Is Non-Negotiable", extra_only:"The legal standard for defensive shooting requires positive identification of your target before you fire. In a dark home at 2am, that is impossible without light. Beyond the legal requirement, a 1,000-lumen LED weapon light is a force multiplier — most threats are not expecting to be blinded by 20,000 candela of white light at close range. The disorienting effect of a high-output weapon light on a dark-adapted eye is significant and gives you a critical window of advantage."},
+      {h:"Lumens vs. Candela — The Number That Matters Most", extra_only:"Lumens measure total light output. Candela measures peak beam intensity — throw and penetration. For indoor home defense at typical room distances under 25 feet, 500 lumens is more than adequate. Candela determines whether you can identify a threat across a room and whether your light defeats photonic barriers — the blinding effect when a light is pointed back at you. The TLR-1 HLX at 20,000 candela is the benchmark for serious home defense. Lights below 10,000 candela struggle to defeat opposing light sources in a confrontation."},
+      {h:"For Compact Pistols: Streamlight TLR-7x", i:0, extra:"The TLR-7x is 2.58 inches long and weighs 2.4 ounces. It does not meaningfully change the profile of a Glock 19 or SIG P320. Dual-fuel gives you flexibility — use the rechargeable battery daily and keep CR123A batteries as backup. Every major holster manufacturer supports the TLR-7x platform. If you carry your home defense pistol or plan to, the TLR-7x is the correct answer."},
+      {h:"For Full-Size Home Defense: Streamlight TLR-1 HLX", i:1, extra:"A staged home defense pistol does not need to be concealable. It needs to be powerful, reliable, and have the widest possible holster support for training and range use. The TLR-1 HLX delivers 1,000 lumens with 20,000 candela. Front-loading battery access is a genuine practical advantage — you change batteries in seconds without a tool and without removing the light. This is the light used by law enforcement and defensive shooting instructors worldwide because it has earned that position through documented performance."},
+      {h:"Budget Option: Olight PLX", i:2, extra:"The Olight PLX competes at a lower price point with magnetic USB charging as its primary advantage. For a home defense gun that stays on the nightstand, holster compatibility is less critical. For any pistol you train with at the range or carry, verify holster availability before purchasing. Olight has expanded their holster ecosystem in recent years but still lags Streamlight significantly."},
+      {h:"Always Carry a Separate Handheld Light", i:3, extra:"Never clear your home using only a weapon-mounted light. Every time you illuminate something, you are pointing your firearm at it. A dedicated handheld light for searching and identification keeps your muzzle discipline intact. The Streamlight ProTac delivers 1,000 lumens in a compact handheld format with TEN-TAP programming. Stage one next to your home defense firearm and practice using both simultaneously."},
+      {h:"Activation Under Stress", extra_only:"Under high stress, fine motor skills degrade significantly. You activate lights with gross motor movement. Ambidextrous activation switches are not a feature preference — they are a safety requirement. Both the TLR-7x and TLR-1 HLX activate with natural grip pressure from either hand. Practice activating your light in complete darkness without looking at it. This is a perishable skill that will fail under stress if you have not trained it repeatedly."},
+      {h:"Battery Discipline", extra_only:"Establish a rotation schedule and change batteries every 6 months regardless of use. Keep spare CR123A batteries staged with your home defense kit. CR123A batteries have a 10-year shelf life. A dead weapon light is worse than no light because it creates false confidence. Never stage a light you have not recently confirmed is operational."},
+      {h:"The Recommendation", extra_only:"Compact carry pistol: TLR-7x. Full-size home defense pistol: TLR-1 HLX. Budget Picatinny or Glock rail platform: Olight PLX. Dedicated handheld for room clearing: Streamlight ProTac. Your weapon light determines whether your home defense plan works in the conditions when you will actually need it — which is darkness. Choose accordingly."}
+    ]
+  },
+  {
+    id:7, title:"EMP and Grid-Down Survival Guide", tag:"Grid-Down", date:"Apr 10, 2026", icon:"&#9889;",
+    excerpt:"An EMP could collapse the power grid for months. A major solar storm could do the same. Here is the complete civilian framework for surviving both — with the exact products to protect and power through it.",
+    prods:[
+      {num:"01", name:"Faraday Bags EMP Protection",        url:"https://amzn.to/3NTI1NV", desc:"Multi-layer Faraday bags that provide military-grade shielding against EMP, CME, and RFID. Protect backup phones, radios, hard drives, and battery banks. Store sealed. Leave sealed until needed. Your most critical electronic insurance."},
+      {num:"02", name:"Jackery Portable Power Station",     url:"https://amzn.to/47RNBXT", desc:"Silent, solar-rechargeable power station for grid-down scenarios. Powers phones, radios, medical devices, and small appliances. Unlike a gasoline generator, it produces no fumes and recharges indefinitely from sunlight. The foundation of any serious home power backup plan."},
+      {num:"03", name:"Raynic Emergency Radio and Charger", url:"https://amzn.to/41XAyR4", desc:"Multi-power emergency radio with NOAA weather bands, hand crank, solar, and USB charging. When cell towers and internet go dark, NOAA radio is among the last information systems standing. Hand crank capability means it works even when all other power is gone."},
+      {num:"04", name:"5 Gallon Water Jugs",                url:"https://amzn.to/4cBmYc8", desc:"Municipal water pressure fails within hours of a major grid outage when electric pumping stations go offline. Store 14+ gallons per person for a two-week minimum supply. Fill them before you need them and rotate annually."},
+      {num:"05", name:"LifeStraw Personal Water Filter",    url:"https://amzn.to/4vjBn4f", desc:"When stored water runs out, you need filtration. LifeStraw handles 1,000 gallons and removes 99.9999% of bacteria and parasites. In extended grid-down, natural water sources become your supply. A LifeStraw makes them safe."},
+      {num:"06", name:"Mountain House Freeze Dried Food",   url:"https://amzn.to/41VFPIT", desc:"30-year shelf life, requires only water. Refrigeration fails immediately in a grid-down event. Freeze-dried meals are the only long-term food storage option that requires no power, minimal water, and no refrigeration. Build a minimum 30-day supply."},
+      {num:"07", name:"Potassium Iodide Tablets",           url:"https://amzn.to/4sJcqgh", desc:"A HEMP detonation is a nuclear event. FDA-approved potassium iodide protects your thyroid from radioactive iodine absorption. Must be taken before or immediately after exposure. Indefinite shelf life. No reason not to have it staged with your kit."},
+      {num:"08", name:"Anker Battery Bank",                 url:"https://amzn.to/4edzPm4", desc:"Stage a high-capacity battery bank inside your Faraday bag as protected backup power. In a grid-down scenario, a charged bank with a protected phone gives you navigation, offline information, and communication capability during the critical assessment window."}
+    ],
+    intro:"In May 2024, a solar flare produced one of the strongest geomagnetic storms in decades. The 1859 Carrington Event — a direct CME hit — destroyed telegraph infrastructure worldwide. A comparable event today would collapse the modern power grid. A high-altitude nuclear EMP detonation could achieve the same result across an entire continent. The US Congressional EMP Commission has documented this threat in detail. This guide gives you the complete civilian action plan.",
+    sections:[
+      {h:"What Is an EMP?", extra_only:"An electromagnetic pulse is a burst of energy that induces destructive electrical currents in conductive materials. It does not harm people directly. What it destroys is every unprotected electronic circuit within range — smartphones, vehicles, radios, medical devices, water pumping stations, power distribution infrastructure. Three primary threats: a High-altitude EMP from a nuclear weapon detonated above 30 miles, which affects no one on the ground but covers a continent electronically. A Coronal Mass Ejection from the sun, like the 1859 Carrington Event. And a localized EMP device or e-bomb with city-block scale effects. All three destroy unprotected electronics through the same mechanism — induced electrical current overload."},
+      {h:"The Congressional EMP Commission Findings", extra_only:"The Commission to Assess the Threat from Electromagnetic Pulse Attack released reports in 2004 and 2008 warning of catastrophic risk to US critical infrastructure. The Commission identified the power grid as the most vulnerable system and warned that extended outage could threaten survival of a significant portion of the American population through cascading failures in food distribution, water treatment, medical systems, and supply chains. These are not prepper blog estimates. They are congressional findings based on technical analysis."},
+      {h:"Priority 1: Protect Your Electronics with Faraday Bags", i:0, extra:"A Faraday cage redirects electromagnetic energy around its exterior, preventing it from reaching electronics inside. Professional Faraday bags achieve this with multiple layers of conductive shielding material. What to protect: backup phone loaded with offline maps and critical documents, emergency radio, battery bank, USB drives with medical records and identification, and any battery-powered medical devices. Items in a Faraday bag must stay sealed. Once you open the bag, the contents are exposed. Store and forget until needed."},
+      {h:"What Goes in the Faraday Bag", extra_only:"Load a dedicated backup phone with offline maps covering your region, PDF survival references, contact lists, and medical information. Add a compact emergency radio, a charged battery bank, and USB charging cables. These are your post-event capability tools — not convenience items. A charged phone with offline maps and a working radio gives you information and navigation when every other system is dark. That information is worth more than almost any other piece of gear in the first 72 hours."},
+      {h:"Priority 2: Power Backup — Jackery Power Station", i:1, extra:"Unlike gasoline generators, a portable power station is silent, emission-free, and recharges via solar panels. In a sustained grid-down scenario, solar recharging makes it indefinitely sustainable. Use it to power your emergency radio, charge devices, run medical equipment, and power LED lighting. A solar-equipped Jackery unit gives you managed electricity as long as sunlight exists. It is the single most important non-Faraday preparedness item for grid-down scenarios."},
+      {h:"Priority 3: Communication — Raynic Emergency Radio", i:2, extra:"Cell towers have generator backup but typically fail within 24-72 hours of sustained grid outage. Internet data centers follow. After that, your information comes from radio. NOAA weather radio broadcasts are transmitted from government facilities with robust backup power and would be among the last information systems operational in a major grid-down event. The Raynic radio receives NOAA, AM, FM, and shortwave bands and charges via solar, hand crank, or USB — meaning it works when everything else fails."},
+      {h:"Priority 4: Water Storage", i:3, extra:"Municipal water pressure is maintained by electric pumping stations. When the grid fails, water pressure drops within hours and stops within 24-48 hours in most systems. A two-week supply requires 14 gallons per person minimum. The most common preparedness mistake is waiting until after an event to fill containers. Fill your storage jugs now, keep them rotated annually, and stage them where you can access them immediately."},
+      {h:"Water Filtration for When Storage Runs Out", i:4},
+      {h:"Priority 5: Food Storage — 30 Days Minimum", i:5, extra:"Refrigeration fails immediately. Freezer food lasts 24-48 hours in a sealed unit. After that, you are eating shelf-stable food. Freeze-dried meals with 30-year shelf life are the most reliable long-term option because they require no power, minimal water, and no refrigeration. Build a minimum 30-day supply. In a true extended grid-down scenario, grocery stores empty within 72 hours and supply chains fail within weeks."},
+      {h:"Priority 6: Nuclear Preparedness — Potassium Iodide", i:6, extra:"A HEMP attack is a nuclear event even if no blast occurs at ground level. The detonation is nuclear in origin, which means radiological concerns apply. The most immediate civilian health threat is radioactive iodine, which concentrates in the thyroid. Potassium iodide saturates the thyroid with stable iodine, blocking radioactive iodine absorption. It must be taken before or immediately after exposure. FDA-approved, indefinite shelf life, inexpensive. There is no reason not to have it staged and ready."},
+      {h:"Protect Backup Power in Your Faraday Bag", i:7, extra:"Your Jackery power station is an electronic device that an EMP could damage. Stage a smaller backup battery bank inside your Faraday bag. If your primary power station survives, you lose nothing. If it does not, your Faraday-protected bank is charged and ready to power your protected phone and radio while you assess the situation. Redundancy at every level is the framework for surviving what you cannot predict."},
+      {h:"The 72-Hour Grid-Down Action Plan", extra_only:"Hour 0-1: If any warning exists, unplug all electronics immediately. Move critical devices into Faraday bags. Fill every container with water — pressure fails soon. Hour 2-6: Deploy your emergency radio and begin monitoring NOAA. Do not travel unless necessary — roads will gridlock as vehicles with electronic ignition stall. Day 2-3: Begin water and food rationing. Deploy the Jackery on solar charging. Maintain radio communication discipline. Day 4-7: Connect with neighbors. Information and mutual aid become the most valuable resources. Week 2 and beyond: Your stored food and water are what separate stability from desperation. A 30-day freeze-dried food supply and 14 gallons of stored water per person give you the time to assess, adapt, and plan beyond the immediate crisis."},
+      {h:"The Bottom Line", extra_only:"You cannot prevent an EMP. You cannot predict a CME. What you can control is whether your critical electronics survive, whether you have power after the grid fails, whether you have information when communications collapse, and whether you have water and food when supply chains stop. Stage the right gear, protect what matters, store what you need, and have a written plan that does not depend on the grid to execute. The civilians who survive extended grid-down events are not the ones with the most gear. They are the ones who prepared specifically for the scenario before it arrived."}
+    ]
+  }];
+
+// ─── RENDER ──────────────────────────────────────────────
+function makeCard(p) {
+  var div = document.createElement("div");
+  div.className = "prod-card";
+  var badge = "";
+  if (p.budget && p.badge) badge = '<div class="prod-badge gold">' + p.badge + "</div>";
+  else if (p.badge) badge = '<div class="prod-badge">' + p.badge + "</div>";
+  var stars = p.rating || 4.5;
+  var reviews = p.reviews || 1000;
+  var fullStars = Math.floor(stars);
+  var halfStar = stars - fullStars >= 0.5 ? 1 : 0;
+  var emptyStars = 5 - fullStars - halfStar;
+  var starHtml = "";
+  for (var i = 0; i < fullStars; i++) starHtml += "&#9733;";
+  if (halfStar) starHtml += "&#9734;";
+  for (var i = 0; i < emptyStars; i++) starHtml += "&#9734;";
+  var reviewStr = reviews >= 1000 ? (reviews/1000).toFixed(1) + "k" : reviews;
+  div.innerHTML =
+    '<div class="prod-body">' +
+      '<div class="prod-cat">' + (CAT_LABELS[p.cat] || p.cat) + "</div>" +
+      badge +
+      '<div class="prod-name">' + p.name + "</div>" +
+      '<div class="prod-stars"><span class="stars">' + starHtml + '</span><span class="star-count">' + stars.toFixed(1) + " (" + reviewStr + " reviews)</span></div>" +
+      '<div class="prod-desc">' + p.desc + "</div>" +
+      '<div class="prod-foot">' +
+        '<a class="prod-btn" href="' + p.url + '" target="_blank" rel="noopener" style="width:100%;display:block;text-align:center;text-decoration:none">View on Amazon &#8599;</a>' +
+      "</div>" +
+    "</div>" +
+    '<div class="aff-note">*Affiliate link &mdash; no extra cost to you.</div>';
+  return div;
+}
+
+function makeCatSection(title, items) {
+  if (!items.length) return null;
+  var sec = document.createElement("div");
+  sec.className = "cat-section";
+  var head = document.createElement("div");
+  head.className = "cat-sec-head";
+  head.innerHTML =
+    '<div class="cat-sec-bar"></div>' +
+    '<div class="cat-sec-title">' + title + "</div>" +
+    '<div class="cat-sec-count">' + items.length + " item" + (items.length !== 1 ? "s" : "") + "</div>";
+  sec.appendChild(head);
+  var grid = document.createElement("div");
+  grid.className = "prod-grid";
+  items.forEach(function(p) { grid.appendChild(makeCard(p)); });
+  sec.appendChild(grid);
+  return sec;
+}
+
+function makeBlogCard(a, i) {
+  var div = document.createElement("div");
+  div.className = "blog-card";
+  div.innerHTML =
+    '<div class="blog-thumb">' + a.icon + '<div class="blog-overlay"></div></div>' +
+    '<div class="blog-body">' +
+      '<div class="blog-meta"><span class="blog-tag">' + a.tag + '</span><span class="blog-date">' + a.date + "</span></div>" +
+      '<div class="blog-title">' + a.title + "</div>" +
+      '<div class="blog-excerpt">' + a.excerpt + "</div>" +
+      '<div class="blog-arrow">Read Article &rarr;</div>' +
+    "</div>";
+  div.addEventListener("click", function() { goArticle(i); });
+  return div;
+}
+
+function makeArtProd(prod) {
+  var div = document.createElement("div");
+  div.className = "art-prod";
+  div.innerHTML =
+    '<div class="art-num">' + prod.num + "</div>" +
+    "<div>" +
+      '<div class="art-prod-name">' + prod.name + "</div>" +
+      '<div class="art-prod-desc">' + prod.desc + "</div>" +
+      '<a class="prod-btn" href="' + prod.url + '" target="_blank" rel="noopener" style="display:inline-block;text-decoration:none">Check Price on Amazon &rarr;</a>' +
+    "</div>";
+  return div;
+}
+
+// ─── NAVIGATION ──────────────────────────────────────────
+var currentCat = "all";
+
+function goPage(name) {
+  document.querySelectorAll(".page").forEach(function(p) { p.classList.remove("active"); });
+  document.getElementById("pg-" + name).classList.add("active");
+  ["home","gear","guides","about","kit"].forEach(function(n) {
+    var el = document.getElementById("nl-" + n);
+    if (el) el.classList.toggle("active", n === name);
+  });
+  window.scrollTo(0, 0);
+  if (name === "gear") {
+    renderGear(currentCat);
+    var si = document.getElementById("search-input");
+    var rc = document.getElementById("results-count");
+    if (si && si.value) { si.value = ""; searchTerm = ""; document.getElementById("search-clear").style.display = "none"; }
+    if (rc) rc.style.display = "none";
+  }
+  if (name === "guides") renderGuides();
+}
+
+function goCat(cat) {
+  currentCat = cat;
+  goPage("gear");
+  document.querySelectorAll(".filter-btn").forEach(function(b) {
+    b.classList.toggle("active", b.dataset.filter === cat);
+  });
+}
+
+function goArticle(i) {
+  var a = ARTICLES[i];
+  document.getElementById("art-crumb").textContent = a.title;
+  document.getElementById("art-title").textContent = a.title;
+  var meta = document.getElementById("art-meta");
+  meta.innerHTML = '<span class="blog-tag">' + a.tag + '</span><span class="blog-date" style="font-size:12px;color:var(--muted)">' + a.date + "</span>";
+
+  var body = document.getElementById("art-body");
+  body.innerHTML = "";
+
+  var intro = document.createElement("p");
+  intro.className = "intro-box";
+  intro.textContent = a.intro;
+  body.appendChild(intro);
+
+  a.sections.forEach(function(sec) {
+    var h2 = document.createElement("h2");
+    h2.textContent = sec.h;
+    body.appendChild(h2);
+    if (sec.extra) {
+      var pp = document.createElement("p");
+      pp.textContent = sec.extra;
+      body.appendChild(pp);
+    }
+    if (sec.extra_only) {
+      var pp2 = document.createElement("p");
+      pp2.textContent = sec.extra_only;
+      body.appendChild(pp2);
+    }
+    if (sec.i !== undefined && a.prods[sec.i]) {
+      body.appendChild(makeArtProd(a.prods[sec.i]));
+    }
+  });
+
+  goPage("article");
+}
+
+// ─── RENDER FUNCTIONS ─────────────────────────────────────
+function renderGear(cat) {
+  var labels = {all:"All Gear", edc:"Everyday Carry (EDC)", survival:"Survival Gear", home:"Home Preparedness", tactical:"Tactical Equipment", medical:"Medical & Trauma", budget:"Budget Picks", maintenance:"Gun Maintenance"};
+  var descs  = {all:"Handpicked gear for prepared civilians. All links go directly to Amazon.", edc:"Items that earn permanent pocket carry through daily utility.", survival:"Gear that performs when conditions deteriorate and the margin for error shrinks.", home:"Your family's grid-down foundation.", tactical:"Purpose-built gear for those who demand more.", medical:"Trauma and first aid essentials. Know how to use them before you need them.", budget:"High-value picks under $25.", maintenance:"Keep your defensive tools clean, lubricated, and ready to perform."};
+  document.getElementById("gear-title").textContent = labels[cat] || "All Gear";
+  document.getElementById("gear-desc").textContent  = descs[cat]  || "";
+  document.getElementById("gear-crumb").textContent = labels[cat] || "All Gear";
+
+  var list = document.getElementById("gear-list");
+  list.innerHTML = "";
+
+  if (cat === "all") {
+    CAT_ORDER.forEach(function(c) {
+      var items = PRODUCTS.filter(function(p) { return p.cat === c; });
+      var sec = makeCatSection(CAT_LABELS[c], items);
+      if (sec) list.appendChild(sec);
+    });
+  } else if (cat === "budget") {
+    var items = PRODUCTS.filter(function(p) { return p.budget; });
+    var sec = makeCatSection("Budget Picks", items);
+    if (sec) list.appendChild(sec);
+  } else {
+    var items = PRODUCTS.filter(function(p) { return p.cat === cat; });
+    var sec = makeCatSection(labels[cat], items);
+    if (sec) list.appendChild(sec);
+  }
+}
+
+function renderGuides() {
+  var el = document.getElementById("guides-list");
+  el.innerHTML = "";
+  ARTICLES.forEach(function(a, i) { el.appendChild(makeBlogCard(a, i)); });
+}
+
+function renderHome() {
+  var homeGear = document.getElementById("home-gear");
+  homeGear.innerHTML = "";
+  // One from each category
+  ["edc","survival","medical","home","tactical"].forEach(function(c) {
+    var p = PRODUCTS.find(function(p) { return p.cat === c; });
+    if (p) homeGear.appendChild(makeCard(p));
+  });
+
+  var homeBlog = document.getElementById("home-blog");
+  homeBlog.innerHTML = "";
+  ARTICLES.slice(0, 3).forEach(function(a, i) { homeBlog.appendChild(makeBlogCard(a, i)); });
+}
+
+// ─── WIRE UP ALL CLICKS ───────────────────────────────────
+
+// ─── SEARCH ───────────────────────────────────────────────────────────────────
+var searchTerm = "";
+
+function initSearch() {
+  var input = document.getElementById("search-input");
+  var clearBtn = document.getElementById("search-clear");
+  if (!input) return;
+
+  input.addEventListener("input", function() {
+    searchTerm = this.value.trim().toLowerCase();
+    clearBtn.style.display = searchTerm ? "block" : "none";
+    if (searchTerm) {
+      runSearch(searchTerm);
+    } else {
+      document.getElementById("results-count").style.display = "none";
+      renderGear(currentCat);
+    }
+  });
+
+  clearBtn.addEventListener("click", function() {
+    input.value = "";
+    searchTerm = "";
+    this.style.display = "none";
+    document.getElementById("results-count").style.display = "none";
+    renderGear(currentCat);
+    input.focus();
+  });
+}
+
+function runSearch(term) {
+  var results = PRODUCTS.filter(function(p) {
+    return (
+      p.name.toLowerCase().indexOf(term) > -1 ||
+      p.desc.toLowerCase().indexOf(term) > -1 ||
+      p.badge.toLowerCase().indexOf(term) > -1 ||
+      (CAT_LABELS[p.cat] || p.cat).toLowerCase().indexOf(term) > -1
+    );
+  });
+
+  var list = document.getElementById("gear-list");
+  var countEl = document.getElementById("results-count");
+
+  if (results.length === 0) {
+    list.innerHTML =
+      '<div class="no-results">' +
+      '<div class="no-results-title">No Results</div>' +
+      '<div class="no-results-sub">No products found for "' + term + '". Try a different search.</div>' +
+      '</div>';
+    countEl.textContent = "0 results for \"" + term + "\"";
+    countEl.style.display = "block";
+    return;
+  }
+
+  // Group by category for display
+  var grouped = {};
+  results.forEach(function(p) {
+    if (!grouped[p.cat]) grouped[p.cat] = [];
+    grouped[p.cat].push(p);
+  });
+
+  var html = "";
+  var catOrder = ["edc","survival","medical","home","tactical","maintenance"];
+  catOrder.forEach(function(c) {
+    if (grouped[c] && grouped[c].length) {
+      var sec = makeCatSection(CAT_LABELS[c] || c, grouped[c]);
+      if (sec) list.appendChild(sec);
+    }
+  });
+
+  // Use DOM approach same as renderGear
+  list.innerHTML = "";
+  catOrder.forEach(function(c) {
+    if (grouped[c] && grouped[c].length) {
+      var sec = makeCatSection(CAT_LABELS[c] || c, grouped[c]);
+      if (sec) list.appendChild(sec);
+    }
+  });
+
+  countEl.textContent = results.length + " result" + (results.length !== 1 ? "s" : "") + " for \"" + term + "\"";
+  countEl.style.display = "block";
+}
+
+document.addEventListener("DOMContentLoaded", function() {
+
+  // Nav
+  document.getElementById("nav-logo").addEventListener("click",  function() { goPage("home"); });
+  document.getElementById("nl-home").addEventListener("click",   function() { goPage("home"); });
+  document.getElementById("nl-gear").addEventListener("click",   function() { goPage("gear"); });
+  document.getElementById("nl-guides").addEventListener("click", function() { goPage("guides"); });
+  document.getElementById("nl-about").addEventListener("click",  function() { goPage("about"); });
+  document.getElementById("nl-kit").addEventListener("click",   function() { goPage("kit"); });
+  document.getElementById("mob-kit").addEventListener("click",   function() { goPage("kit"); document.getElementById("mobMenu").classList.remove("open"); });
+  document.getElementById("nl-shop").addEventListener("click",   function() { goPage("gear"); });
+
+  // Mobile menu
+  document.getElementById("ham-btn").addEventListener("click",    function() { document.getElementById("mobMenu").classList.toggle("open"); });
+  document.getElementById("mob-home").addEventListener("click",   function() { goPage("home");   document.getElementById("mobMenu").classList.remove("open"); });
+  document.getElementById("mob-gear").addEventListener("click",   function() { goPage("gear");   document.getElementById("mobMenu").classList.remove("open"); });
+  document.getElementById("mob-guides").addEventListener("click", function() { goPage("guides"); document.getElementById("mobMenu").classList.remove("open"); });
+  document.getElementById("mob-about").addEventListener("click",  function() { goPage("about");  document.getElementById("mobMenu").classList.remove("open"); });
+
+  // Hero buttons
+  document.getElementById("hero-shop").addEventListener("click",   function() { goPage("gear"); });
+  document.getElementById("hero-guides").addEventListener("click", function() { goPage("guides"); });
+  document.getElementById("hero-kit").addEventListener("click",   function() { goPage("kit"); });
+
+  // Home buttons
+  document.getElementById("home-view-all").addEventListener("click",   function() { goPage("gear"); });
+  document.getElementById("home-all-guides").addEventListener("click", function() { goPage("guides"); });
+  document.getElementById("yt-btn").addEventListener("click",          function() { window.open("https://www.youtube.com/@preparedcitizenz","_blank"); });
+
+  // Category cards
+  document.querySelectorAll(".cat-card").forEach(function(card) {
+    card.addEventListener("click", function() { goCat(this.dataset.cat); });
+  });
+
+  // Gear filter buttons
+  document.querySelectorAll(".filter-btn").forEach(function(btn) {
+    btn.addEventListener("click", function() {
+      currentCat = this.dataset.filter;
+      document.querySelectorAll(".filter-btn").forEach(function(b) { b.classList.remove("active"); });
+      this.classList.add("active");
+      renderGear(currentCat);
+    });
+  });
+
+  // Article breadcrumb
+  document.getElementById("bc-guides").addEventListener("click", function() { goPage("guides"); });
+
+  // Email
+  document.getElementById("em1-btn").addEventListener("click", function() {
+    var v = document.getElementById("em1").value;
+    if (v && v.indexOf("@") > -1) {
+      document.getElementById("es1").style.display = "block";
+      document.getElementById("em1").value = "";
+      setTimeout(function() { document.getElementById("es1").style.display = "none"; }, 4000);
+    }
+  });
+  document.getElementById("em2-btn").addEventListener("click", function() {
+    var v = document.getElementById("em2").value;
+    if (v && v.indexOf("@") > -1) {
+      document.getElementById("es2").style.display = "block";
+      document.getElementById("em2").value = "";
+      setTimeout(function() { document.getElementById("es2").style.display = "none"; }, 4000);
+    }
+  });
+
+  // Footer links
+  document.getElementById("footer-logo").addEventListener("click", function() { goPage("home"); });
+  document.getElementById("footer-yt").addEventListener("click",   function() { window.open("https://www.youtube.com/@preparedcitizenz","_blank"); });
+  document.getElementById("footer-tiktok").addEventListener("click", function() { window.open("https://www.tiktok.com/@preparedcitizens","_blank"); });
+  document.getElementById("mob-tiktok").addEventListener("click",   function() { window.open("https://www.tiktok.com/@preparedcitizens","_blank"); document.getElementById("mobMenu").classList.remove("open"); });
+  document.getElementById("footer-contact").addEventListener("click", function() { window.open("mailto:contact@preparedcitizen.com","_blank"); });
+  document.querySelectorAll(".footer-col a[data-cat]").forEach(function(a) {
+    a.addEventListener("click", function() { goCat(this.dataset.cat); });
+  });
+  document.querySelectorAll(".footer-col a[data-article]").forEach(function(a) {
+    a.addEventListener("click", function() { goArticle(parseInt(this.dataset.article)); });
+  });
+  document.querySelectorAll(".footer-col a[data-page]").forEach(function(a) {
+    a.addEventListener("click", function() { goPage(this.dataset.page); });
+  });
+
+  // Render initial content
+  renderHome();
+  initSearch();
+});
+</script>
+</body>
+</html>
